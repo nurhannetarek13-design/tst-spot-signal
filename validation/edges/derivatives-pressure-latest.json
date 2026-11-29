@@ -8,30 +8,22 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "NEARUSDT",
-      "price": 2.886,
-      "quoteVolume24h": 24691261.8171,
-      "score": 60,
-      "oiChange2h": -0.008587763004985538,
-      "takerBuySellRatio1h": 1.0918999999999999,
-      "fundingRate": 5.916e-05,
-      "basis": -0.0007323031449306683,
-      "paperLongPressure": false
-    },
-    {
       "symbol": "WLFIUSDT",
-      "price": 0.0167,
-      "quoteVolume24h": 49365270.14621,
-      "score": 55,
-      "oiChange2h": 0.006154695311391345,
-      "takerBuySellRatio1h": 0.8892,
-      "fundingRate": -0.00106863,
-      "basis": -0.0006300505472370821,
+      "price": 0.0159,
+      "quoteVolume24h": 31548146.64893,
+      "score": 25,
+      "oiChange2h": -0.008266933538050303,
+      "takerBuySellRatio1h": 1.01915,
+      "fundingRate": -0.00117074,
+      "basis": -0.004386408224123062,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 2,
-  "usableCount": 2,
-  "failures": {},
-  "generatedAt": "2026-11-29T11:25:56.347389+00:00"
+  "universeCount": 3,
+  "usableCount": 1,
+  "failures": {
+    "UUSDT": "NO_FUTURES_SERIES",
+    "PEPEUSDT": "NO_FUTURES_SERIES"
+  },
+  "generatedAt": "2026-11-29T19:28:31.747562+00:00"
 }
