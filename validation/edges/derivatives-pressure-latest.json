@@ -8,44 +8,30 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "TRUMPUSDT",
-      "price": 0.759,
-      "quoteVolume24h": 20812470.887154,
-      "score": 100,
-      "oiChange2h": 0.03127835368358722,
-      "takerBuySellRatio1h": 1.1561,
-      "fundingRate": -0.00010255,
-      "basis": -0.00021021930316389437,
-      "paperLongPressure": true
-    },
-    {
-      "symbol": "PORTALUSDT",
-      "price": 0.01523,
-      "quoteVolume24h": 32960743.847329,
-      "score": 70,
-      "oiChange2h": 0.029161757566490643,
-      "takerBuySellRatio1h": 0.9757750000000001,
-      "fundingRate": -9.493e-05,
-      "basis": -0.0010072945184804727,
+      "symbol": "NEARUSDT",
+      "price": 2.886,
+      "quoteVolume24h": 24691261.8171,
+      "score": 60,
+      "oiChange2h": -0.008587763004985538,
+      "takerBuySellRatio1h": 1.0918999999999999,
+      "fundingRate": 5.916e-05,
+      "basis": -0.0007323031449306683,
       "paperLongPressure": false
     },
     {
-      "symbol": "NEARUSDT",
-      "price": 2.944,
-      "quoteVolume24h": 22022783.7374,
-      "score": 40,
-      "oiChange2h": -0.0019897471434583425,
-      "takerBuySellRatio1h": 0.7409,
-      "fundingRate": 4.916e-05,
-      "basis": -0.0008586991175233427,
+      "symbol": "WLFIUSDT",
+      "price": 0.0167,
+      "quoteVolume24h": 49365270.14621,
+      "score": 55,
+      "oiChange2h": 0.006154695311391345,
+      "takerBuySellRatio1h": 0.8892,
+      "fundingRate": -0.00106863,
+      "basis": -0.0006300505472370821,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 5,
-  "usableCount": 3,
-  "failures": {
-    "UUSDT": "NO_FUTURES_SERIES",
-    "RWUSDUSDT": "NO_FUTURES_SERIES"
-  },
-  "generatedAt": "2026-11-29T02:33:19.328705+00:00"
+  "universeCount": 2,
+  "usableCount": 2,
+  "failures": {},
+  "generatedAt": "2026-11-29T11:25:56.347389+00:00"
 }
