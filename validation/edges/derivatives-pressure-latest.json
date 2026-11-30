@@ -8,32 +8,33 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "NEARUSDT",
-      "price": 2.968,
-      "quoteVolume24h": 40148332.4534,
+      "symbol": "WLFIUSDT",
+      "price": 0.0135,
+      "quoteVolume24h": 30134998.2518,
       "score": 90,
-      "oiChange2h": 0.012351327616273888,
-      "takerBuySellRatio1h": 1.28225,
-      "fundingRate": 7.43e-06,
-      "basis": -0.0006146994576821108,
+      "oiChange2h": 0.03933830574796482,
+      "takerBuySellRatio1h": 1.127325,
+      "fundingRate": -0.00041239,
+      "basis": -0.0019003850178570536,
       "paperLongPressure": true
     },
     {
-      "symbol": "WLFIUSDT",
-      "price": 0.0138,
-      "quoteVolume24h": 34654606.00287,
-      "score": 25,
-      "oiChange2h": -0.07617891426987411,
-      "takerBuySellRatio1h": 0.8807,
-      "fundingRate": -0.00242219,
-      "basis": -0.005683156101880749,
+      "symbol": "EULUSDT",
+      "price": 1.507,
+      "quoteVolume24h": 20227347.68418,
+      "score": 55,
+      "oiChange2h": 0.387133851724067,
+      "takerBuySellRatio1h": 1.0099,
+      "fundingRate": -0.00993686,
+      "basis": -0.06915433747559385,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 3,
+  "universeCount": 4,
   "usableCount": 2,
   "failures": {
-    "PEPEUSDT": "NO_FUTURES_SERIES"
+    "PEPEUSDT": "NO_FUTURES_SERIES",
+    "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-11-30T01:32:01.067526+00:00"
+  "generatedAt": "2026-11-30T10:58:08.795070+00:00"
 }
