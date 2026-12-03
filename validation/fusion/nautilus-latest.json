@@ -1,12 +1,46 @@
 {
   "engine": "NAUTILUS_TRADER",
   "strategyId": "TST_CANDIDATE_NAUTILUS_VALIDATOR_V1",
-  "status": "NO_CANDIDATE",
+  "status": "FAIL",
   "pass": false,
-  "candidateId": null,
-  "candidateFingerprint": null,
+  "independentEnginePass": false,
+  "candidateId": "PUBLIC_EDGE_LAB:HOLOUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "47d4daea870e3a1ab59c",
+  "symbol": "HOLOUSDT",
+  "family": "TS_MOMENTUM",
+  "timeframe": "1h",
+  "params": {
+    "emaFast": 48,
+    "emaSlow": 120,
+    "retLookback": 24,
+    "retMin": 0.02,
+    "atrMin": 0.006,
+    "atrMax": 0.08,
+    "relvol": 0.8,
+    "holdBars": 24,
+    "sl": 0.03,
+    "tp": 0.06
+  },
+  "base": {
+    "trades": 160,
+    "wins": 58,
+    "winRate": 0.3625,
+    "netPnlUSDT": -6.20483175,
+    "expectancyUSDT": -0.0387801984375,
+    "profitFactor": 0.6805574632746971,
+    "maxDrawdownUSDT": 6.371123319999999
+  },
+  "stress2x": {
+    "trades": 160,
+    "wins": 55,
+    "winRate": 0.34375,
+    "netPnlUSDT": -8.83957293,
+    "expectancyUSDT": -0.055247330812499995,
+    "profitFactor": 0.5812048372916732,
+    "maxDrawdownUSDT": 8.83957293
+  },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-02T10:40:56.225128+00:00",
-  "notes": "No unified candidate; Nautilus install and execution validation skipped."
+  "generatedAt": "2026-12-03T01:01:14.936521+00:00",
+  "notes": "NautilusTrader event-driven Binance Spot CASH validation of the exact unified candidate; long-only; no leverage."
 }
