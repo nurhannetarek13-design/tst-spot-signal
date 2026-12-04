@@ -5,9 +5,9 @@
   "pass": false,
   "candidateId": null,
   "candidateFingerprint": null,
-  "candidateStatus": "POOL_EXHAUSTED_AFTER_VALIDATOR_REJECTIONS",
+  "candidateStatus": "NO_UNREJECTED_COMPATIBLE_CANDIDATE",
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-03T01:05:53.336659+00:00",
+  "generatedAt": "2026-12-04T03:35:20.859412+00:00",
   "notes": "No unified candidate; Freqtrade image pull and backtest skipped."
 }
