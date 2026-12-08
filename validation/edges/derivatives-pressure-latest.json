@@ -9,35 +9,35 @@
   "candidates": [
     {
       "symbol": "STRKUSDT",
-      "price": 0.05032,
-      "quoteVolume24h": 102605829.203408,
-      "score": 40,
-      "oiChange2h": -0.03229198269981837,
-      "takerBuySellRatio1h": 0.9510500000000001,
-      "fundingRate": -6.2e-07,
-      "basis": -0.0003740894737740419,
+      "price": 0.06077,
+      "quoteVolume24h": 93042026.2291275,
+      "score": 70,
+      "oiChange2h": 0.09171953443992198,
+      "takerBuySellRatio1h": 1.0256750000000001,
+      "fundingRate": -4.507e-05,
+      "basis": -0.0005858492220373046,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "SUIUSDT",
+      "price": 0.5935,
+      "quoteVolume24h": 21659739.40372,
+      "score": 60,
+      "oiChange2h": 0.013150166316614031,
+      "takerBuySellRatio1h": 0.978375,
+      "fundingRate": 1.6e-06,
+      "basis": -0.0009658172647054597,
       "paperLongPressure": false
     },
     {
       "symbol": "NEARUSDT",
-      "price": 2.733,
-      "quoteVolume24h": 70872372.3032,
+      "price": 2.919,
+      "quoteVolume24h": 77090993.5031,
       "score": 40,
-      "oiChange2h": -0.0023034623119501108,
-      "takerBuySellRatio1h": 0.98335,
-      "fundingRate": 3.137e-05,
-      "basis": -0.001041998975634728,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "ALGOUSDT",
-      "price": 0.1117,
-      "quoteVolume24h": 23460266.2467,
-      "score": 35,
-      "oiChange2h": -0.012436593897085513,
-      "takerBuySellRatio1h": 0.856825,
-      "fundingRate": -0.00086451,
-      "basis": -0.0016651627237596056,
+      "oiChange2h": -0.0011570081421078404,
+      "takerBuySellRatio1h": 0.945325,
+      "fundingRate": 0.0001,
+      "basis": -0.000513962652047284,
       "paperLongPressure": false
     }
   ],
@@ -48,5 +48,5 @@
     "RWUSDUSDT": "NO_FUTURES_SERIES",
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-07T14:36:53.753795+00:00"
+  "generatedAt": "2026-12-08T03:57:36.239204+00:00"
 }
