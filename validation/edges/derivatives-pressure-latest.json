@@ -9,44 +9,44 @@
   "candidates": [
     {
       "symbol": "STRKUSDT",
-      "price": 0.06077,
-      "quoteVolume24h": 93042026.2291275,
-      "score": 70,
-      "oiChange2h": 0.09171953443992198,
-      "takerBuySellRatio1h": 1.0256750000000001,
-      "fundingRate": -4.507e-05,
-      "basis": -0.0005858492220373046,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "SUIUSDT",
-      "price": 0.5935,
-      "quoteVolume24h": 21659739.40372,
-      "score": 60,
-      "oiChange2h": 0.013150166316614031,
-      "takerBuySellRatio1h": 0.978375,
-      "fundingRate": 1.6e-06,
-      "basis": -0.0009658172647054597,
-      "paperLongPressure": false
+      "price": 0.05223,
+      "quoteVolume24h": 69720443.6597203,
+      "score": 90,
+      "oiChange2h": 0.021487758696424164,
+      "takerBuySellRatio1h": 1.1063,
+      "fundingRate": -7.307e-05,
+      "basis": -0.001306572842584841,
+      "paperLongPressure": true
     },
     {
       "symbol": "NEARUSDT",
-      "price": 2.919,
-      "quoteVolume24h": 77090993.5031,
+      "price": 2.918,
+      "quoteVolume24h": 69284446.759,
       "score": 40,
-      "oiChange2h": -0.0011570081421078404,
-      "takerBuySellRatio1h": 0.945325,
+      "oiChange2h": -0.01770207719439154,
+      "takerBuySellRatio1h": 0.855175,
       "fundingRate": 0.0001,
-      "basis": -0.000513962652047284,
+      "basis": -0.00022779593817412458,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.0911,
+      "quoteVolume24h": 36835117.683932,
+      "score": 40,
+      "oiChange2h": -0.07169068548031388,
+      "takerBuySellRatio1h": 0.777025,
+      "fundingRate": 8.72e-06,
+      "basis": -0.0013767150770495062,
       "paperLongPressure": false
     }
   ],
   "universeCount": 6,
   "usableCount": 3,
   "failures": {
-    "PEPEUSDT": "NO_FUTURES_SERIES",
     "RWUSDUSDT": "NO_FUTURES_SERIES",
-    "UUSDT": "NO_FUTURES_SERIES"
+    "UUSDT": "NO_FUTURES_SERIES",
+    "PEPEUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-08T03:57:36.239204+00:00"
+  "generatedAt": "2026-12-08T15:14:46.528688+00:00"
 }
