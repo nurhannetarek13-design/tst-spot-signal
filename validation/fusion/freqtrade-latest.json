@@ -4,9 +4,9 @@
   "status": "FAIL",
   "pass": false,
   "independentEnginePass": false,
-  "candidateId": "PUBLIC_EDGE_LAB:HOLOUSDT:TS_MOMENTUM",
-  "candidateFingerprint": "47d4daea870e3a1ab59c",
-  "symbol": "HOLOUSDT",
+  "candidateId": "PUBLIC_EDGE_LAB:SAHARAUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "5a8be2536ed727aaa38e",
+  "symbol": "SAHARAUSDT",
   "family": "TS_MOMENTUM",
   "timeframe": "1h",
   "validationScope": "FULL_CANDIDATE",
@@ -14,25 +14,25 @@
   "excludedConfirmations": [],
   "eligibleOutcome": "CANDIDATE_VALIDATION",
   "base": {
-    "trades": 169,
-    "wins": 58,
-    "winRate": 0.3431952662721893,
-    "profitFactor": 0.8213368405188025,
-    "expectancyUSDT": -0.019589263609467458,
-    "netPnlUSDT": -3.3105855500000003,
-    "maxDrawdownUSDT": 4.681126059999998
+    "trades": 205,
+    "wins": 67,
+    "winRate": 0.32682926829268294,
+    "profitFactor": 0.8442772575116205,
+    "expectancyUSDT": -0.01821008843902439,
+    "netPnlUSDT": -3.7330681299999995,
+    "maxDrawdownUSDT": 5.15481228
   },
   "stress2x": {
-    "trades": 168,
-    "wins": 54,
-    "winRate": 0.32142857142857145,
-    "profitFactor": 0.7182934167922337,
-    "expectancyUSDT": -0.034140267261904764,
-    "netPnlUSDT": -5.7355649,
-    "maxDrawdownUSDT": 6.928226559999999
+    "trades": 208,
+    "wins": 66,
+    "winRate": 0.3173076923076923,
+    "profitFactor": 0.7624809155747081,
+    "expectancyUSDT": -0.030629906634615383,
+    "netPnlUSDT": -6.37102058,
+    "maxDrawdownUSDT": 6.3710205800000015
   },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-10T17:19:02.349118+00:00",
+  "generatedAt": "2026-12-10T17:20:17.295356+00:00",
   "notes": "Freqtrade validates only the manifest-declared historical scope. CORE_TRIGGER_ONLY explicitly excludes L2/order-book/taker-flow/spread/depth confirmation and cannot authorize live trading."
 }
