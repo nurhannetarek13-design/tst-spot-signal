@@ -1,13 +1,38 @@
 {
   "engine": "FREQTRADE",
   "strategyId": "TST_CANDIDATE_FREQTRADE_VALIDATOR_V1",
-  "status": "NO_CANDIDATE",
+  "status": "FAIL",
   "pass": false,
-  "candidateId": null,
-  "candidateFingerprint": null,
-  "candidateStatus": "NO_UNREJECTED_COMPATIBLE_CANDIDATE",
+  "independentEnginePass": false,
+  "candidateId": "PUBLIC_EDGE_LAB:HOLOUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "47d4daea870e3a1ab59c",
+  "symbol": "HOLOUSDT",
+  "family": "TS_MOMENTUM",
+  "timeframe": "1h",
+  "validationScope": "FULL_CANDIDATE",
+  "fullStrategyValidated": null,
+  "excludedConfirmations": [],
+  "eligibleOutcome": "CANDIDATE_VALIDATION",
+  "base": {
+    "trades": 169,
+    "wins": 58,
+    "winRate": 0.3431952662721893,
+    "profitFactor": 0.8213368405188025,
+    "expectancyUSDT": -0.019589263609467458,
+    "netPnlUSDT": -3.3105855500000003,
+    "maxDrawdownUSDT": 4.681126059999998
+  },
+  "stress2x": {
+    "trades": 168,
+    "wins": 54,
+    "winRate": 0.32142857142857145,
+    "profitFactor": 0.7182934167922337,
+    "expectancyUSDT": -0.034140267261904764,
+    "netPnlUSDT": -5.7355649,
+    "maxDrawdownUSDT": 6.928226559999999
+  },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-09T15:31:04.633447+00:00",
-  "notes": "No unified candidate; Freqtrade image pull and backtest skipped."
+  "generatedAt": "2026-12-10T17:19:02.349118+00:00",
+  "notes": "Freqtrade validates only the manifest-declared historical scope. CORE_TRIGGER_ONLY explicitly excludes L2/order-book/taker-flow/spread/depth confirmation and cannot authorize live trading."
 }
