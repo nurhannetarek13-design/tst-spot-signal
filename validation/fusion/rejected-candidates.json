@@ -191,9 +191,9 @@
       "family": "TS_MOMENTUM",
       "hardFailValidators": [
         "vectorbt",
-        "nautilus"
+        "freqtrade"
       ],
-      "rejectedAt": "2026-12-03T01:01:37.541566+00:00"
+      "rejectedAt": "2026-12-10T17:19:27.477499+00:00"
     },
     {
       "candidateId": "VECTORBT:ZECUSDT:VOLATILITY_MOMENTUM",
