@@ -2,7 +2,7 @@
   "strategyId": "TST_UNIFIED_CANDIDATE_V1",
   "candidateId": null,
   "candidateFingerprint": null,
-  "status": "POOL_EXHAUSTED_AFTER_VALIDATOR_REJECTIONS",
+  "status": "NO_UNREJECTED_COMPATIBLE_CANDIDATE",
   "candidatePool": [
     {
       "source": "PUBLIC_EDGE_LAB",
@@ -121,5 +121,5 @@
     "nautilus",
     "forward"
   ],
-  "generatedAt": "2026-12-10T17:21:12.950476+00:00"
+  "generatedAt": "2026-12-11T16:43:39.267840+00:00"
 }
