@@ -9,54 +9,64 @@
   "candidates": [
     {
       "symbol": "ATUSDT",
-      "price": 0.1497,
-      "quoteVolume24h": 56444796.81113,
-      "score": 80,
-      "oiChange2h": 0.017121115268011078,
-      "takerBuySellRatio1h": 1.054375,
+      "price": 0.1496,
+      "quoteVolume24h": 24267473.21685,
+      "score": 70,
+      "oiChange2h": -0.02866566211658672,
+      "takerBuySellRatio1h": 1.172825,
       "fundingRate": 5e-05,
-      "basis": 1.0025175221084481e-06,
-      "paperLongPressure": true
-    },
-    {
-      "symbol": "NEARUSDT",
-      "price": 2.566,
-      "quoteVolume24h": 32945683.97,
-      "score": 60,
-      "oiChange2h": -0.007656469965362289,
-      "takerBuySellRatio1h": 1.103925,
-      "fundingRate": 2e-06,
-      "basis": -0.000628704961772919,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "PREDICTUSDT",
-      "price": 0.88,
-      "quoteVolume24h": 57028587.10148,
-      "score": 40,
-      "oiChange2h": -0.015501621445108582,
-      "takerBuySellRatio1h": 1.016225,
-      "fundingRate": 5e-05,
-      "basis": 5.400044628345313e-06,
+      "basis": -0.0002925120261996206,
       "paperLongPressure": false
     },
     {
       "symbol": "EDENUSDT",
-      "price": 0.07786,
-      "quoteVolume24h": 25029688.980111,
+      "price": 0.09346,
+      "quoteVolume24h": 30768001.842702,
+      "score": 60,
+      "oiChange2h": -0.006662460950918381,
+      "takerBuySellRatio1h": 1.104525,
+      "fundingRate": 5e-05,
+      "basis": -0.00018328551646396019,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "price": 0.8238,
+      "quoteVolume24h": 20404117.70426,
+      "score": 55,
+      "oiChange2h": -0.05777756880338525,
+      "takerBuySellRatio1h": 1.1319,
+      "fundingRate": -0.00050562,
+      "basis": -0.0025960579547844587,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "NEARUSDT",
+      "price": 2.505,
+      "quoteVolume24h": 25267457.9762,
       "score": 40,
-      "oiChange2h": -0.04682413867487545,
-      "takerBuySellRatio1h": 0.944875,
-      "fundingRate": -8.88e-06,
-      "basis": -0.0007250397795220964,
+      "oiChange2h": -0.004221927435178685,
+      "takerBuySellRatio1h": 0.684725,
+      "fundingRate": -2.74e-06,
+      "basis": -0.00025459924461812555,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.0971,
+      "quoteVolume24h": 24847867.251583,
+      "score": 40,
+      "oiChange2h": -0.04505356801101201,
+      "takerBuySellRatio1h": 0.593325,
+      "fundingRate": 1.562e-05,
+      "basis": -0.0004480821065363516,
       "paperLongPressure": false
     }
   ],
   "universeCount": 6,
-  "usableCount": 4,
+  "usableCount": 5,
   "failures": {
-    "PEPEUSDT": "NO_FUTURES_SERIES",
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-12T03:34:07.516005+00:00"
+  "generatedAt": "2026-12-12T19:13:52.865873+00:00"
 }
