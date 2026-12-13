@@ -8,32 +8,41 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "NEARUSDT",
-      "price": 2.537,
-      "quoteVolume24h": 26482803.489,
+      "symbol": "EDENUSDT",
+      "price": 0.13482,
+      "quoteVolume24h": 38532159.131964,
       "score": 90,
-      "oiChange2h": 0.008137828350561316,
-      "takerBuySellRatio1h": 1.4898500000000001,
-      "fundingRate": 0.0001,
-      "basis": -0.0007881007278139895,
+      "oiChange2h": 0.04434918217005546,
+      "takerBuySellRatio1h": 1.1003,
+      "fundingRate": 5e-05,
+      "basis": -0.00040564002122955856,
       "paperLongPressure": true
     },
     {
-      "symbol": "EDENUSDT",
-      "price": 0.10357,
-      "quoteVolume24h": 28402017.594951,
-      "score": 70,
-      "oiChange2h": 0.18734045964398027,
-      "takerBuySellRatio1h": 0.9789,
+      "symbol": "INITUSDT",
+      "price": 0.16233,
+      "quoteVolume24h": 29507761.125563,
+      "score": 40,
+      "oiChange2h": -0.012536042443042072,
+      "takerBuySellRatio1h": 0.8917999999999999,
       "fundingRate": 5e-05,
-      "basis": -0.0009493634248092242,
+      "basis": -0.0009285516221463341,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "ATUSDT",
+      "price": 0.0633,
+      "quoteVolume24h": 23326294.82967,
+      "score": 40,
+      "oiChange2h": -0.015469213674228155,
+      "takerBuySellRatio1h": 0.828625,
+      "fundingRate": -0.00018842,
+      "basis": -0.0015776775676734633,
       "paperLongPressure": false
     }
   ],
   "universeCount": 3,
-  "usableCount": 2,
-  "failures": {
-    "UUSDT": "NO_FUTURES_SERIES"
-  },
-  "generatedAt": "2026-12-13T08:03:54.283842+00:00"
+  "usableCount": 3,
+  "failures": {},
+  "generatedAt": "2026-12-13T23:58:39.785952+00:00"
 }
