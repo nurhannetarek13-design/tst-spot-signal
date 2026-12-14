@@ -9,40 +9,42 @@
   "candidates": [
     {
       "symbol": "EDENUSDT",
-      "price": 0.13482,
-      "quoteVolume24h": 38532159.131964,
+      "price": 0.15234,
+      "quoteVolume24h": 33883400.929334,
       "score": 90,
-      "oiChange2h": 0.04434918217005546,
-      "takerBuySellRatio1h": 1.1003,
+      "oiChange2h": 0.1296692738346099,
+      "takerBuySellRatio1h": 1.090475,
       "fundingRate": 5e-05,
-      "basis": -0.00040564002122955856,
+      "basis": -0.0002659301906972056,
       "paperLongPressure": true
     },
     {
       "symbol": "INITUSDT",
-      "price": 0.16233,
-      "quoteVolume24h": 29507761.125563,
-      "score": 40,
-      "oiChange2h": -0.012536042443042072,
-      "takerBuySellRatio1h": 0.8917999999999999,
+      "price": 0.17303,
+      "quoteVolume24h": 47518602.084937,
+      "score": 70,
+      "oiChange2h": 0.21589227171504954,
+      "takerBuySellRatio1h": 1.021725,
       "fundingRate": 5e-05,
-      "basis": -0.0009285516221463341,
+      "basis": 0.0002163807094830439,
       "paperLongPressure": false
     },
     {
-      "symbol": "ATUSDT",
-      "price": 0.0633,
-      "quoteVolume24h": 23326294.82967,
-      "score": 40,
-      "oiChange2h": -0.015469213674228155,
-      "takerBuySellRatio1h": 0.828625,
-      "fundingRate": -0.00018842,
-      "basis": -0.0015776775676734633,
+      "symbol": "NEARUSDT",
+      "price": 2.501,
+      "quoteVolume24h": 20445266.9575,
+      "score": 70,
+      "oiChange2h": -0.0004931201919768924,
+      "takerBuySellRatio1h": 1.3473,
+      "fundingRate": 0.0001,
+      "basis": -0.0004518148246062115,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 3,
+  "universeCount": 4,
   "usableCount": 3,
-  "failures": {},
-  "generatedAt": "2026-12-13T23:58:39.785952+00:00"
+  "failures": {
+    "UUSDT": "NO_FUTURES_SERIES"
+  },
+  "generatedAt": "2026-12-14T13:25:04.854786+00:00"
 }
