@@ -9,54 +9,44 @@
   "candidates": [
     {
       "symbol": "NEARUSDT",
-      "price": 2.166,
-      "quoteVolume24h": 50605806.5196,
-      "score": 80,
-      "oiChange2h": 0.0010902952336855343,
-      "takerBuySellRatio1h": 1.0759,
+      "price": 2.235,
+      "quoteVolume24h": 51314413.8243,
+      "score": 90,
+      "oiChange2h": 0.005691067649064241,
+      "takerBuySellRatio1h": 1.3248250000000001,
       "fundingRate": 0.0001,
-      "basis": -0.0005233494180004739,
+      "basis": -0.0005631878197016604,
       "paperLongPressure": true
     },
     {
       "symbol": "ENAUSDT",
-      "price": 0.0989,
-      "quoteVolume24h": 30891432.891194,
-      "score": 60,
-      "oiChange2h": -0.021793513002316578,
-      "takerBuySellRatio1h": 1.107125,
+      "price": 0.1002,
+      "quoteVolume24h": 34096481.897422,
+      "score": 70,
+      "oiChange2h": -0.008920482571862176,
+      "takerBuySellRatio1h": 1.198175,
       "fundingRate": 5e-05,
-      "basis": -0.0007547136256375042,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price": 0.04002,
-      "quoteVolume24h": 23715104.7471548,
-      "score": 35,
-      "oiChange2h": -0.01191935211283035,
-      "takerBuySellRatio1h": 1.026575,
-      "fundingRate": -0.00055026,
-      "basis": -0.0014893137245354238,
+      "basis": -0.0007747688243723294,
       "paperLongPressure": false
     },
     {
       "symbol": "EDENUSDT",
-      "price": 0.0618,
-      "quoteVolume24h": 27918616.391517,
+      "price": 0.05819,
+      "quoteVolume24h": 24774207.808283,
       "score": 25,
-      "oiChange2h": -0.008650400242659506,
-      "takerBuySellRatio1h": 0.8779250000000001,
-      "fundingRate": -0.00054477,
-      "basis": -0.008872398617291055,
+      "oiChange2h": -0.03751366268723233,
+      "takerBuySellRatio1h": 0.981225,
+      "fundingRate": -0.00058731,
+      "basis": -0.005321941636515559,
       "paperLongPressure": false
     }
   ],
   "universeCount": 6,
-  "usableCount": 4,
+  "usableCount": 3,
   "failures": {
     "PEPEUSDT": "NO_FUTURES_SERIES",
+    "RWUSDUSDT": "NO_FUTURES_SERIES",
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-16T15:47:48.250542+00:00"
+  "generatedAt": "2026-12-16T22:52:14.463262+00:00"
 }
