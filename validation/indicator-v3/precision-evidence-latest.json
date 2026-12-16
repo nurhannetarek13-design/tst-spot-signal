@@ -39,6 +39,6 @@
     "HOLDOUT_NET_NOT_POSITIVE",
     "BACKTEST_INTEGRITY_NOT_PROVEN"
   ],
-  "generatedAt": "2026-12-14T22:21:55.157816+00:00",
+  "generatedAt": "2026-12-16T01:02:53.956712+00:00",
   "note": "claimSupported is evidence-only and never enables live trading by itself."
 }
