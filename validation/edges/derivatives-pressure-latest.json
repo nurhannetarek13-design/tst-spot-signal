@@ -9,54 +9,65 @@
   "candidates": [
     {
       "symbol": "ENAUSDT",
-      "price": 0.117,
-      "quoteVolume24h": 42647515.562922,
-      "score": 90,
-      "oiChange2h": 0.052896704627867,
-      "takerBuySellRatio1h": 1.06535,
-      "fundingRate": 5e-05,
-      "basis": -1.8798245269291414e-05,
-      "paperLongPressure": true
-    },
-    {
-      "symbol": "NEARUSDT",
-      "price": 2.304,
-      "quoteVolume24h": 41230217.9825,
+      "price": 0.118,
+      "quoteVolume24h": 42048154.813612,
       "score": 80,
-      "oiChange2h": 0.006832849090648185,
-      "takerBuySellRatio1h": 1.064425,
-      "fundingRate": 0.0001,
-      "basis": -0.0005886160394646955,
+      "oiChange2h": 0.009360170076692098,
+      "takerBuySellRatio1h": 1.1378,
+      "fundingRate": 5e-05,
+      "basis": 5.484281092549281e-05,
       "paperLongPressure": true
     },
     {
       "symbol": "WLDUSDT",
-      "price": 0.2252,
-      "quoteVolume24h": 26014677.73789,
-      "score": 70,
-      "oiChange2h": 0.05480646351292573,
-      "takerBuySellRatio1h": 0.973525,
-      "fundingRate": -0.000219,
-      "basis": -0.0010630187094223809,
+      "price": 0.2258,
+      "quoteVolume24h": 29316606.33581,
+      "score": 60,
+      "oiChange2h": 0.0033598582151028733,
+      "takerBuySellRatio1h": 0.987175,
+      "fundingRate": -0.00016336,
+      "basis": -0.0011342744052248444,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "STRKUSDT",
+      "price": 0.04295,
+      "quoteVolume24h": 20825727.5906431,
+      "score": 60,
+      "oiChange2h": -0.001540634727326795,
+      "takerBuySellRatio1h": 1.0838999999999999,
+      "fundingRate": -0.00013903,
+      "basis": -0.0015477407107032937,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "NEARUSDT",
+      "price": 2.325,
+      "quoteVolume24h": 37200649.9797,
+      "score": 40,
+      "oiChange2h": -0.019474090502693442,
+      "takerBuySellRatio1h": 0.9556749999999999,
+      "fundingRate": 0.0001,
+      "basis": -0.0009515361924440358,
       "paperLongPressure": false
     },
     {
       "symbol": "NOTUSDT",
-      "price": 0.00032,
-      "quoteVolume24h": 21528031.475564,
+      "price": 0.00033,
+      "quoteVolume24h": 22411537.15179,
       "score": 25,
-      "oiChange2h": -0.04233916862457021,
-      "takerBuySellRatio1h": 1.0127,
-      "fundingRate": -0.00333057,
-      "basis": -0.006694822462067762,
+      "oiChange2h": -0.024337635838899363,
+      "takerBuySellRatio1h": 1.04405,
+      "fundingRate": -0.00234079,
+      "basis": -0.007242643716476316,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 6,
-  "usableCount": 4,
+  "universeCount": 7,
+  "usableCount": 5,
   "failures": {
     "PEPEUSDT": "NO_FUTURES_SERIES",
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-17T15:57:39.528419+00:00"
+  "generatedAt": "2026-12-17T20:22:34.711260+00:00"
 }
