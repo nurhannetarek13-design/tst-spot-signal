@@ -9,43 +9,32 @@
   "candidates": [
     {
       "symbol": "ENAUSDT",
-      "price": 0.1053,
-      "quoteVolume24h": 31552173.094376,
+      "price": 0.1104,
+      "quoteVolume24h": 37574472.641831,
       "score": 90,
-      "oiChange2h": 0.03877279528538091,
-      "takerBuySellRatio1h": 1.14495,
+      "oiChange2h": 0.055041170798808325,
+      "takerBuySellRatio1h": 1.0767250000000002,
       "fundingRate": 5e-05,
-      "basis": -3.988882414929229e-06,
+      "basis": -0.00022594740498860233,
       "paperLongPressure": true
     },
     {
       "symbol": "NEARUSDT",
-      "price": 2.271,
-      "quoteVolume24h": 53547466.0873,
+      "price": 2.314,
+      "quoteVolume24h": 51403461.7187,
       "score": 60,
-      "oiChange2h": 0.012211501014479431,
-      "takerBuySellRatio1h": 1.02755,
+      "oiChange2h": 0.0008161624880091978,
+      "takerBuySellRatio1h": 1.02725,
       "fundingRate": 0.0001,
-      "basis": -0.00038113044732046575,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "EDENUSDT",
-      "price": 0.06203,
-      "quoteVolume24h": 23727952.758572,
-      "score": 55,
-      "oiChange2h": 0.06551068852258868,
-      "takerBuySellRatio1h": 0.962125,
-      "fundingRate": -0.00088223,
-      "basis": -0.005872628741592223,
+      "basis": -0.00035343326194370306,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 5,
-  "usableCount": 3,
+  "universeCount": 4,
+  "usableCount": 2,
   "failures": {
     "PEPEUSDT": "NO_FUTURES_SERIES",
     "RWUSDUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-17T02:58:23.072871+00:00"
+  "generatedAt": "2026-12-17T09:27:02.977609+00:00"
 }
