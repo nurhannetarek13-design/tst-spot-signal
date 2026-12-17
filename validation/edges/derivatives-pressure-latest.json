@@ -8,45 +8,44 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "NEARUSDT",
-      "price": 2.235,
-      "quoteVolume24h": 51314413.8243,
+      "symbol": "ENAUSDT",
+      "price": 0.1053,
+      "quoteVolume24h": 31552173.094376,
       "score": 90,
-      "oiChange2h": 0.005691067649064241,
-      "takerBuySellRatio1h": 1.3248250000000001,
-      "fundingRate": 0.0001,
-      "basis": -0.0005631878197016604,
+      "oiChange2h": 0.03877279528538091,
+      "takerBuySellRatio1h": 1.14495,
+      "fundingRate": 5e-05,
+      "basis": -3.988882414929229e-06,
       "paperLongPressure": true
     },
     {
-      "symbol": "ENAUSDT",
-      "price": 0.1002,
-      "quoteVolume24h": 34096481.897422,
-      "score": 70,
-      "oiChange2h": -0.008920482571862176,
-      "takerBuySellRatio1h": 1.198175,
-      "fundingRate": 5e-05,
-      "basis": -0.0007747688243723294,
+      "symbol": "NEARUSDT",
+      "price": 2.271,
+      "quoteVolume24h": 53547466.0873,
+      "score": 60,
+      "oiChange2h": 0.012211501014479431,
+      "takerBuySellRatio1h": 1.02755,
+      "fundingRate": 0.0001,
+      "basis": -0.00038113044732046575,
       "paperLongPressure": false
     },
     {
       "symbol": "EDENUSDT",
-      "price": 0.05819,
-      "quoteVolume24h": 24774207.808283,
-      "score": 25,
-      "oiChange2h": -0.03751366268723233,
-      "takerBuySellRatio1h": 0.981225,
-      "fundingRate": -0.00058731,
-      "basis": -0.005321941636515559,
+      "price": 0.06203,
+      "quoteVolume24h": 23727952.758572,
+      "score": 55,
+      "oiChange2h": 0.06551068852258868,
+      "takerBuySellRatio1h": 0.962125,
+      "fundingRate": -0.00088223,
+      "basis": -0.005872628741592223,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 6,
+  "universeCount": 5,
   "usableCount": 3,
   "failures": {
     "PEPEUSDT": "NO_FUTURES_SERIES",
-    "RWUSDUSDT": "NO_FUTURES_SERIES",
-    "UUSDT": "NO_FUTURES_SERIES"
+    "RWUSDUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-16T22:52:14.463262+00:00"
+  "generatedAt": "2026-12-17T02:58:23.072871+00:00"
 }
