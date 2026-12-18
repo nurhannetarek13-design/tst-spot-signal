@@ -4,9 +4,9 @@
   "status": "FAIL",
   "pass": false,
   "independentEnginePass": false,
-  "candidateId": "PUBLIC_EDGE_LAB:HOLOUSDT:TS_MOMENTUM",
-  "candidateFingerprint": "47d4daea870e3a1ab59c",
-  "symbol": "HOLOUSDT",
+  "candidateId": "PUBLIC_EDGE_LAB:SAHARAUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "5a8be2536ed727aaa38e",
+  "symbol": "SAHARAUSDT",
   "family": "TS_MOMENTUM",
   "timeframe": "1h",
   "params": {
@@ -22,25 +22,25 @@
     "tp": 0.06
   },
   "base": {
-    "trades": 31,
+    "trades": 27,
     "wins": 9,
-    "winRate": 0.2903225806451613,
-    "netPnlUSDT": -1.7435658219151813,
-    "expectancyUSDT": -0.05624405877145746,
-    "profitFactor": 0.5930632516228299,
-    "maxDrawdownUSDT": 1.7980911353602314
+    "winRate": 0.3333333333333333,
+    "netPnlUSDT": -0.4569137097350702,
+    "expectancyUSDT": -0.016922729990187783,
+    "profitFactor": 0.8366889871464336,
+    "maxDrawdownUSDT": 1.3840944719174428
   },
   "stress2x": {
-    "trades": 31,
-    "wins": 8,
-    "winRate": 0.25806451612903225,
-    "netPnlUSDT": -2.253214946869741,
-    "expectancyUSDT": -0.07268435312483036,
-    "profitFactor": 0.5147095631836729,
-    "maxDrawdownUSDT": 2.253214946869741
+    "trades": 27,
+    "wins": 9,
+    "winRate": 0.3333333333333333,
+    "netPnlUSDT": -0.902396563451042,
+    "expectancyUSDT": -0.03342209494263119,
+    "profitFactor": 0.7080620801731302,
+    "maxDrawdownUSDT": 1.5472630831263803
   },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-18T08:42:05.201876+00:00",
+  "generatedAt": "2026-12-18T08:45:29.320379+00:00",
   "notes": "Same unified candidate; next-bar entry; long-only; 5.5 USDT; realistic base and doubled friction."
 }
