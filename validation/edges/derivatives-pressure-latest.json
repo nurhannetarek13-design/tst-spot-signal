@@ -8,47 +8,47 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "NEARUSDT",
-      "price": 2.242,
-      "quoteVolume24h": 32479541.3162,
+      "symbol": "EDENUSDT",
+      "price": 0.09253,
+      "quoteVolume24h": 23235337.803643,
       "score": 70,
-      "oiChange2h": -0.005415995547366714,
-      "takerBuySellRatio1h": 1.3810499999999999,
-      "fundingRate": 2.962e-05,
-      "basis": -3.857567510701099e-05,
+      "oiChange2h": 0.19854146873076783,
+      "takerBuySellRatio1h": 1.022675,
+      "fundingRate": -3.583e-05,
+      "basis": -1.904091763382798e-05,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.1151,
+      "quoteVolume24h": 30857511.743088,
+      "score": 60,
+      "oiChange2h": -0.014120166944993962,
+      "takerBuySellRatio1h": 1.094375,
+      "fundingRate": 5e-05,
+      "basis": -0.0005957829202640763,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "NEARUSDT",
+      "price": 2.318,
+      "quoteVolume24h": 29781641.3524,
+      "score": 60,
+      "oiChange2h": 0.00919083029737,
+      "takerBuySellRatio1h": 0.819875,
+      "fundingRate": 0.0001,
+      "basis": -0.0004668516512029708,
       "paperLongPressure": false
     },
     {
       "symbol": "WLDUSDT",
       "price": 0.2231,
-      "quoteVolume24h": 34611983.95011,
-      "score": 60,
-      "oiChange2h": 0.004567680681592856,
-      "takerBuySellRatio1h": 0.714025,
-      "fundingRate": -0.00019412,
-      "basis": -0.000562442322440404,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price": 0.04138,
-      "quoteVolume24h": 20192641.9891344,
-      "score": 60,
-      "oiChange2h": 0.005944827103465888,
-      "takerBuySellRatio1h": 0.9073249999999999,
-      "fundingRate": -0.00015981,
-      "basis": -0.0020603793330110642,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "ENAUSDT",
-      "price": 0.1139,
-      "quoteVolume24h": 39956370.770869,
+      "quoteVolume24h": 23510610.21061,
       "score": 40,
-      "oiChange2h": -0.0046875226642281165,
-      "takerBuySellRatio1h": 0.757675,
-      "fundingRate": 5e-05,
-      "basis": 0.00044002400035170197,
+      "oiChange2h": -0.015736135490248326,
+      "takerBuySellRatio1h": 0.874525,
+      "fundingRate": -3.218e-05,
+      "basis": -0.0008756805222049913,
       "paperLongPressure": false
     }
   ],
@@ -58,5 +58,5 @@
     "UUSDT": "NO_FUTURES_SERIES",
     "PEPEUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-18T10:17:27.889082+00:00"
+  "generatedAt": "2026-12-18T16:25:47.299828+00:00"
 }
