@@ -1,13 +1,38 @@
 {
   "engine": "FREQTRADE",
   "strategyId": "TST_CANDIDATE_FREQTRADE_VALIDATOR_V1",
-  "status": "NO_CANDIDATE",
+  "status": "FAIL",
   "pass": false,
-  "candidateId": null,
-  "candidateFingerprint": null,
-  "candidateStatus": "NO_UNREJECTED_COMPATIBLE_CANDIDATE",
+  "independentEnginePass": false,
+  "candidateId": "PUBLIC_EDGE_LAB:SAHARAUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "5a8be2536ed727aaa38e",
+  "symbol": "SAHARAUSDT",
+  "family": "TS_MOMENTUM",
+  "timeframe": "1h",
+  "validationScope": "FULL_CANDIDATE",
+  "fullStrategyValidated": null,
+  "excludedConfirmations": [],
+  "eligibleOutcome": "CANDIDATE_VALIDATION",
+  "base": {
+    "trades": 204,
+    "wins": 67,
+    "winRate": 0.3284313725490196,
+    "profitFactor": 0.8506663865770331,
+    "expectancyUSDT": -0.017416749166666665,
+    "netPnlUSDT": -3.55301683,
+    "maxDrawdownUSDT": 5.15481228
+  },
+  "stress2x": {
+    "trades": 207,
+    "wins": 66,
+    "winRate": 0.3188405797101449,
+    "profitFactor": 0.7681021870017122,
+    "expectancyUSDT": -0.029829555458937194,
+    "netPnlUSDT": -6.17471798,
+    "maxDrawdownUSDT": 6.362002220000001
+  },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-17T08:54:12.218754+00:00",
-  "notes": "No unified candidate; Freqtrade image pull and backtest skipped."
+  "generatedAt": "2026-12-18T08:45:12.021545+00:00",
+  "notes": "Freqtrade validates only the manifest-declared historical scope. CORE_TRIGGER_ONLY explicitly excludes L2/order-book/taker-flow/spread/depth confirmation and cannot authorize live trading."
 }
