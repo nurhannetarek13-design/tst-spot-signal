@@ -4,9 +4,9 @@
   "status": "FAIL",
   "pass": false,
   "independentEnginePass": false,
-  "candidateId": "PUBLIC_EDGE_LAB:HOLOUSDT:TS_MOMENTUM",
-  "candidateFingerprint": "47d4daea870e3a1ab59c",
-  "symbol": "HOLOUSDT",
+  "candidateId": "PUBLIC_EDGE_LAB:SAHARAUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "5a8be2536ed727aaa38e",
+  "symbol": "SAHARAUSDT",
   "family": "TS_MOMENTUM",
   "timeframe": "1h",
   "params": {
@@ -22,25 +22,25 @@
     "tp": 0.06
   },
   "base": {
-    "trades": 161,
-    "wins": 60,
-    "winRate": 0.37267080745341613,
-    "netPnlUSDT": -5.92041211,
-    "expectancyUSDT": -0.03677274602484472,
-    "profitFactor": 0.6916598765427608,
-    "maxDrawdownUSDT": 6.385874229999998
+    "trades": 157,
+    "wins": 57,
+    "winRate": 0.3630573248407643,
+    "netPnlUSDT": -2.1637368500000003,
+    "expectancyUSDT": -0.01378176337579618,
+    "profitFactor": 0.8815121205620478,
+    "maxDrawdownUSDT": 4.23002854
   },
   "stress2x": {
-    "trades": 161,
-    "wins": 56,
-    "winRate": 0.34782608695652173,
-    "netPnlUSDT": -8.57209367,
-    "expectancyUSDT": -0.053242817826086954,
-    "profitFactor": 0.5895438661602136,
-    "maxDrawdownUSDT": 8.90449461
+    "trades": 157,
+    "wins": 53,
+    "winRate": 0.3375796178343949,
+    "netPnlUSDT": -4.75488315,
+    "expectancyUSDT": -0.030285879936305736,
+    "profitFactor": 0.7612273433691491,
+    "maxDrawdownUSDT": 6.037093790000002
   },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-18T08:43:52.473347+00:00",
+  "generatedAt": "2026-12-18T08:45:22.627555+00:00",
   "notes": "NautilusTrader event-driven Binance Spot CASH validation of the exact unified candidate; long-only; no leverage."
 }
