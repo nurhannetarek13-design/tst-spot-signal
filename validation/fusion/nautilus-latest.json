@@ -1,46 +1,12 @@
 {
   "engine": "NAUTILUS_TRADER",
   "strategyId": "TST_CANDIDATE_NAUTILUS_VALIDATOR_V1",
-  "status": "FAIL",
+  "status": "NO_CANDIDATE",
   "pass": false,
-  "independentEnginePass": false,
-  "candidateId": "PUBLIC_EDGE_LAB:SAHARAUSDT:TS_MOMENTUM",
-  "candidateFingerprint": "5a8be2536ed727aaa38e",
-  "symbol": "SAHARAUSDT",
-  "family": "TS_MOMENTUM",
-  "timeframe": "1h",
-  "params": {
-    "emaFast": 48,
-    "emaSlow": 120,
-    "retLookback": 24,
-    "retMin": 0.02,
-    "atrMin": 0.006,
-    "atrMax": 0.08,
-    "relvol": 0.8,
-    "holdBars": 24,
-    "sl": 0.03,
-    "tp": 0.06
-  },
-  "base": {
-    "trades": 157,
-    "wins": 57,
-    "winRate": 0.3630573248407643,
-    "netPnlUSDT": -2.1637368500000003,
-    "expectancyUSDT": -0.01378176337579618,
-    "profitFactor": 0.8815121205620478,
-    "maxDrawdownUSDT": 4.23002854
-  },
-  "stress2x": {
-    "trades": 157,
-    "wins": 53,
-    "winRate": 0.3375796178343949,
-    "netPnlUSDT": -4.75488315,
-    "expectancyUSDT": -0.030285879936305736,
-    "profitFactor": 0.7612273433691491,
-    "maxDrawdownUSDT": 6.037093790000002
-  },
+  "candidateId": null,
+  "candidateFingerprint": null,
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-18T08:45:22.627555+00:00",
-  "notes": "NautilusTrader event-driven Binance Spot CASH validation of the exact unified candidate; long-only; no leverage."
+  "generatedAt": "2026-12-18T08:50:39.551863+00:00",
+  "notes": "No unified candidate; Nautilus install and execution validation skipped."
 }
