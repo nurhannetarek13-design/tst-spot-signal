@@ -8,47 +8,47 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "ENAUSDT",
-      "price": 0.1184,
-      "quoteVolume24h": 27494767.106878,
-      "score": 90,
-      "oiChange2h": 0.002840582936326941,
-      "takerBuySellRatio1h": 1.36275,
-      "fundingRate": 5e-05,
-      "basis": -0.0003740119878149484,
-      "paperLongPressure": true
+      "symbol": "NEARUSDT",
+      "price": 2.359,
+      "quoteVolume24h": 27983389.2875,
+      "score": 70,
+      "oiChange2h": -0.006170835015332776,
+      "takerBuySellRatio1h": 1.4024,
+      "fundingRate": 0.0001,
+      "basis": 9.968776624891262e-05,
+      "paperLongPressure": false
     },
     {
       "symbol": "EDENUSDT",
-      "price": 0.08034,
-      "quoteVolume24h": 31452764.640386,
+      "price": 0.07557,
+      "quoteVolume24h": 33458248.041864,
       "score": 60,
-      "oiChange2h": 0.01062195813536726,
-      "takerBuySellRatio1h": 1.008875,
-      "fundingRate": -1.255e-05,
-      "basis": -0.0015696011694462664,
+      "oiChange2h": 0.0010269796314854585,
+      "takerBuySellRatio1h": 0.909775,
+      "fundingRate": -1.246e-05,
+      "basis": -0.0025517532920685815,
       "paperLongPressure": false
     },
     {
-      "symbol": "NEARUSDT",
-      "price": 2.339,
-      "quoteVolume24h": 30740144.3852,
+      "symbol": "ENAUSDT",
+      "price": 0.1204,
+      "quoteVolume24h": 26809762.540995,
       "score": 60,
-      "oiChange2h": 0.0004529055900699408,
-      "takerBuySellRatio1h": 0.97845,
-      "fundingRate": 0.0001,
-      "basis": -0.0001225630477579287,
+      "oiChange2h": -0.022436320776821894,
+      "takerBuySellRatio1h": 1.1108,
+      "fundingRate": 5e-05,
+      "basis": -0.00032167825661011396,
       "paperLongPressure": false
     },
     {
-      "symbol": "INITUSDT",
-      "price": 0.25536,
-      "quoteVolume24h": 20474168.770615,
-      "score": 40,
-      "oiChange2h": -0.04938700560222209,
-      "takerBuySellRatio1h": 0.931675,
-      "fundingRate": -9.637e-05,
-      "basis": -0.001150419868737873,
+      "symbol": "MMTUSDT",
+      "price": 0.1493,
+      "quoteVolume24h": 22239706.51547,
+      "score": 60,
+      "oiChange2h": 0.019422283474127333,
+      "takerBuySellRatio1h": 0.9313750000000001,
+      "fundingRate": 5e-05,
+      "basis": -0.0003813805977639362,
       "paperLongPressure": false
     }
   ],
@@ -58,5 +58,5 @@
     "UUSDT": "NO_FUTURES_SERIES",
     "PEPEUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-18T20:42:29.669802+00:00"
+  "generatedAt": "2026-12-19T00:04:52.641040+00:00"
 }
