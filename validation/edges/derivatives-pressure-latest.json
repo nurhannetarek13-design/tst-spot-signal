@@ -9,64 +9,42 @@
   "candidates": [
     {
       "symbol": "NEARUSDT",
-      "price": 2.335,
-      "quoteVolume24h": 29451956.4109,
-      "score": 90,
-      "oiChange2h": 0.012677442803118888,
-      "takerBuySellRatio1h": 1.48795,
-      "fundingRate": 8.385e-05,
-      "basis": -0.000535483139062376,
-      "paperLongPressure": true
+      "price": 2.331,
+      "quoteVolume24h": 28258260.3414,
+      "score": 70,
+      "oiChange2h": -0.006976130327444263,
+      "takerBuySellRatio1h": 1.2982,
+      "fundingRate": 0.0001,
+      "basis": -0.0004340082904125131,
+      "paperLongPressure": false
     },
     {
       "symbol": "ENAUSDT",
-      "price": 0.1268,
-      "quoteVolume24h": 50876044.261873,
-      "score": 80,
-      "oiChange2h": 0.006095627738532228,
-      "takerBuySellRatio1h": 1.057725,
-      "fundingRate": 5e-05,
-      "basis": -0.0008621605366102569,
-      "paperLongPressure": true
-    },
-    {
-      "symbol": "INITUSDT",
-      "price": 0.33094,
-      "quoteVolume24h": 21871797.934442,
-      "score": 70,
-      "oiChange2h": 0.05027661708523001,
-      "takerBuySellRatio1h": 0.99175,
-      "fundingRate": 5e-05,
-      "basis": 0.00026407117778926015,
+      "price": 0.1256,
+      "quoteVolume24h": 37879828.524627,
+      "score": 40,
+      "oiChange2h": -0.0457246079929049,
+      "takerBuySellRatio1h": 0.8436250000000001,
+      "fundingRate": 4.753e-05,
+      "basis": -0.0006299241185062643,
       "paperLongPressure": false
     },
     {
       "symbol": "STRKUSDT",
-      "price": 0.05287,
-      "quoteVolume24h": 27420628.5123916,
-      "score": 65,
-      "oiChange2h": 0.037044170433198076,
-      "takerBuySellRatio1h": 0.9445749999999999,
-      "fundingRate": -0.0005667,
-      "basis": -0.0015309228239241968,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "MMTUSDT",
-      "price": 0.1327,
-      "quoteVolume24h": 20715173.90948,
-      "score": 45,
-      "oiChange2h": 0.016737833352047593,
-      "takerBuySellRatio1h": 1.03755,
-      "fundingRate": -0.00114432,
-      "basis": -0.0036607917877494733,
+      "price": 0.05282,
+      "quoteVolume24h": 31820140.7572319,
+      "score": 40,
+      "oiChange2h": -0.06306000427078629,
+      "takerBuySellRatio1h": 0.9526,
+      "fundingRate": -0.00026533,
+      "basis": -0.0012792236018080994,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 6,
-  "usableCount": 5,
+  "universeCount": 4,
+  "usableCount": 3,
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-20T18:41:40.060331+00:00"
+  "generatedAt": "2026-12-20T22:05:45.680298+00:00"
 }
