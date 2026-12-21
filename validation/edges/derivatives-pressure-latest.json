@@ -8,47 +8,47 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "STRKUSDT",
-      "price": 0.05325,
-      "quoteVolume24h": 34243017.1281289,
-      "score": 80,
-      "oiChange2h": 0.0164911235971672,
-      "takerBuySellRatio1h": 1.0826,
-      "fundingRate": -0.00028944,
-      "basis": -0.001103023440562123,
+      "symbol": "ONDOUSDT",
+      "price": 0.1851,
+      "quoteVolume24h": 25762061.82453,
+      "score": 90,
+      "oiChange2h": 0.019953190035351343,
+      "takerBuySellRatio1h": 1.3094000000000001,
+      "fundingRate": -0.00046858,
+      "basis": -0.0018023763264489734,
       "paperLongPressure": true
     },
     {
-      "symbol": "ONDOUSDT",
-      "price": 0.1834,
-      "quoteVolume24h": 22681379.43533,
-      "score": 55,
-      "oiChange2h": 0.012602766526538689,
-      "takerBuySellRatio1h": 0.867125,
-      "fundingRate": -0.00082032,
-      "basis": -0.0024067206167385224,
+      "symbol": "STRKUSDT",
+      "price": 0.0505,
+      "quoteVolume24h": 37605554.240679,
+      "score": 40,
+      "oiChange2h": -0.08211794668133343,
+      "takerBuySellRatio1h": 0.941625,
+      "fundingRate": -0.00012995,
+      "basis": -0.0012746683575115547,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "NEARUSDT",
+      "price": 2.298,
+      "quoteVolume24h": 30023553.8234,
+      "score": 40,
+      "oiChange2h": -0.008004334152036496,
+      "takerBuySellRatio1h": 0.6683250000000001,
+      "fundingRate": 0.0001,
+      "basis": -0.0004612244560704415,
       "paperLongPressure": false
     },
     {
       "symbol": "ENAUSDT",
       "price": 0.1234,
-      "quoteVolume24h": 31936799.764296,
+      "quoteVolume24h": 27835484.538385,
       "score": 40,
-      "oiChange2h": -0.02297879272668335,
-      "takerBuySellRatio1h": 1.046825,
-      "fundingRate": 5e-05,
-      "basis": -0.0002983135921753588,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "NEARUSDT",
-      "price": 2.273,
-      "quoteVolume24h": 30448764.862,
-      "score": 40,
-      "oiChange2h": -0.009748697548138008,
-      "takerBuySellRatio1h": 0.84255,
-      "fundingRate": 0.0001,
-      "basis": -0.0003524735570584747,
+      "oiChange2h": -0.017247409010114123,
+      "takerBuySellRatio1h": 0.668025,
+      "fundingRate": 2.615e-05,
+      "basis": -0.00039107379136926745,
       "paperLongPressure": false
     }
   ],
@@ -57,5 +57,5 @@
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-21T01:26:22.857599+00:00"
+  "generatedAt": "2026-12-21T07:38:48.234079+00:00"
 }
