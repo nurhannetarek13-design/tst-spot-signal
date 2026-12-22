@@ -9,42 +9,53 @@
   "candidates": [
     {
       "symbol": "NEARUSDT",
-      "price": 2.114,
-      "quoteVolume24h": 24596795.9394,
-      "score": 80,
-      "oiChange2h": 0.004074319264865123,
-      "takerBuySellRatio1h": 1.107975,
-      "fundingRate": 7.012e-05,
-      "basis": -0.0004074438419613413,
+      "price": 2.171,
+      "quoteVolume24h": 31564790.3823,
+      "score": 100,
+      "oiChange2h": 0.05696582667693684,
+      "takerBuySellRatio1h": 1.185625,
+      "fundingRate": 0.0001,
+      "basis": -0.0005724043692815206,
+      "paperLongPressure": true
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "price": 0.1577,
+      "quoteVolume24h": 23237599.02729,
+      "score": 90,
+      "oiChange2h": 0.01705396973854234,
+      "takerBuySellRatio1h": 1.723075,
+      "fundingRate": -9.222e-05,
+      "basis": -0.0010411618827260716,
       "paperLongPressure": true
     },
     {
       "symbol": "HOMEUSDT",
-      "price": 0.00608,
-      "quoteVolume24h": 36942059.15,
-      "score": 60,
-      "oiChange2h": -0.08874452710372904,
-      "takerBuySellRatio1h": 1.0888499999999999,
+      "price": 0.00737,
+      "quoteVolume24h": 30854166.97594,
+      "score": 70,
+      "oiChange2h": 0.04747300689895528,
+      "takerBuySellRatio1h": 1.037875,
       "fundingRate": 5e-05,
-      "basis": 0.0007420826689965576,
+      "basis": 0.0010716586970529463,
       "paperLongPressure": false
     },
     {
-      "symbol": "ONDOUSDT",
-      "price": 0.1522,
-      "quoteVolume24h": 28589535.62244,
-      "score": 60,
-      "oiChange2h": -0.004994296142553756,
-      "takerBuySellRatio1h": 1.10985,
-      "fundingRate": -0.00026214,
-      "basis": -0.0011314999786360413,
+      "symbol": "STRKUSDT",
+      "price": 0.05251,
+      "quoteVolume24h": 20898670.9538853,
+      "score": 40,
+      "oiChange2h": -0.0243585425792463,
+      "takerBuySellRatio1h": 0.9814,
+      "fundingRate": -0.00018268,
+      "basis": -0.00015680965504361044,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 4,
-  "usableCount": 3,
+  "universeCount": 5,
+  "usableCount": 4,
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-22T14:27:57.348938+00:00"
+  "generatedAt": "2026-12-22T20:29:21.114755+00:00"
 }
