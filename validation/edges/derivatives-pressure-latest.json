@@ -8,77 +8,65 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "HOMEUSDT",
-      "price": 0.00736,
-      "quoteVolume24h": 32003233.91022,
+      "symbol": "STRKUSDT",
+      "price": 0.05455,
+      "quoteVolume24h": 33077408.9420917,
       "score": 90,
-      "oiChange2h": 0.022581244557819735,
-      "takerBuySellRatio1h": 1.10035,
-      "fundingRate": 0.00017609,
-      "basis": 0.0019309248708294646,
+      "oiChange2h": 0.012748271494525065,
+      "takerBuySellRatio1h": 1.2978750000000001,
+      "fundingRate": -2.4e-06,
+      "basis": -0.0018167155425219406,
       "paperLongPressure": true
     },
     {
-      "symbol": "STRKUSDT",
-      "price": 0.05509,
-      "quoteVolume24h": 30674394.4718251,
-      "score": 70,
-      "oiChange2h": 0.0424622383145723,
-      "takerBuySellRatio1h": 0.929175,
-      "fundingRate": 5e-05,
-      "basis": -0.0009128650439125252,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "price": 0.155,
-      "quoteVolume24h": 20145349.04106,
-      "score": 70,
-      "oiChange2h": -0.036551056166638785,
-      "takerBuySellRatio1h": 1.180575,
-      "fundingRate": -7.019e-05,
-      "basis": -0.001617325772441336,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "WLDUSDT",
-      "price": 0.2462,
-      "quoteVolume24h": 21040975.99467,
-      "score": 65,
-      "oiChange2h": -0.0015064324856629563,
-      "takerBuySellRatio1h": 1.26205,
-      "fundingRate": -0.00052825,
-      "basis": -0.0010699850729223304,
-      "paperLongPressure": false
-    },
-    {
       "symbol": "NEARUSDT",
-      "price": 2.193,
-      "quoteVolume24h": 47457630.7312,
-      "score": 40,
-      "oiChange2h": -0.029551805095630823,
-      "takerBuySellRatio1h": 0.80335,
+      "price": 2.142,
+      "quoteVolume24h": 50687604.2708,
+      "score": 70,
+      "oiChange2h": -0.01616586712772128,
+      "takerBuySellRatio1h": 1.3823750000000001,
       "fundingRate": 0.0001,
-      "basis": -0.0003968634222942802,
+      "basis": -0.00022832787315030245,
       "paperLongPressure": false
     },
     {
       "symbol": "ENAUSDT",
-      "price": 0.1196,
-      "quoteVolume24h": 30299205.446909,
+      "price": 0.12,
+      "quoteVolume24h": 31843189.924991,
+      "score": 60,
+      "oiChange2h": -0.004541121966141759,
+      "takerBuySellRatio1h": 1.128325,
+      "fundingRate": -1.329e-05,
+      "basis": -0.0009355117718564676,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "WLDUSDT",
+      "price": 0.2435,
+      "quoteVolume24h": 20693949.84273,
+      "score": 60,
+      "oiChange2h": 0.004024382952967365,
+      "takerBuySellRatio1h": 1.048225,
+      "fundingRate": -0.00043244,
+      "basis": -0.0010367789485066226,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "price": 0.00677,
+      "quoteVolume24h": 25685999.62063,
       "score": 40,
-      "oiChange2h": -0.04968723060860347,
-      "takerBuySellRatio1h": 0.9555,
-      "fundingRate": 1.44e-05,
-      "basis": -0.00059116438734097,
+      "oiChange2h": -0.02961683211459598,
+      "takerBuySellRatio1h": 1.022425,
+      "fundingRate": 5e-05,
+      "basis": 0.0005310541276919434,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 8,
-  "usableCount": 6,
+  "universeCount": 6,
+  "usableCount": 5,
   "failures": {
-    "UUSDT": "NO_FUTURES_SERIES",
     "PEPEUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-23T00:40:05.204531+00:00"
+  "generatedAt": "2026-12-23T06:51:23.583905+00:00"
 }
