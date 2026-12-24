@@ -8,54 +8,43 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "ENAUSDT",
-      "price": 0.1274,
-      "quoteVolume24h": 29620934.439023,
-      "score": 90,
-      "oiChange2h": 0.006198419190561522,
-      "takerBuySellRatio1h": 1.31765,
-      "fundingRate": 5e-05,
-      "basis": -0.0009839695548797822,
+      "symbol": "NEARUSDT",
+      "price": 2.22,
+      "quoteVolume24h": 25574682.9127,
+      "score": 100,
+      "oiChange2h": 0.022507901480322,
+      "takerBuySellRatio1h": 1.4324249999999998,
+      "fundingRate": 0.0001,
+      "basis": -0.0001813634977114731,
       "paperLongPressure": true
     },
     {
-      "symbol": "NEARUSDT",
-      "price": 2.204,
-      "quoteVolume24h": 30402148.2628,
-      "score": 60,
-      "oiChange2h": -0.006591755842307978,
-      "takerBuySellRatio1h": 1.130225,
-      "fundingRate": 0.0001,
-      "basis": -0.0003299092810057358,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price": 0.05439,
-      "quoteVolume24h": 22217287.1589776,
-      "score": 40,
-      "oiChange2h": -0.030073704430405468,
-      "takerBuySellRatio1h": 0.942625,
-      "fundingRate": 2.75e-05,
-      "basis": -0.0009655403928455764,
+      "symbol": "ENAUSDT",
+      "price": 0.1258,
+      "quoteVolume24h": 27447671.341783,
+      "score": 70,
+      "oiChange2h": 0.0379871161218186,
+      "takerBuySellRatio1h": 0.988525,
+      "fundingRate": -5.18e-06,
+      "basis": -0.0003463335738405071,
       "paperLongPressure": false
     },
     {
       "symbol": "DIAUSDT",
-      "price": 0.2023,
-      "quoteVolume24h": 20295890.34824,
-      "score": 25,
-      "oiChange2h": -0.004522222267539844,
-      "takerBuySellRatio1h": 1.016225,
-      "fundingRate": -0.00975894,
-      "basis": -0.0869819732617152,
+      "price": 0.2077,
+      "quoteVolume24h": 21853469.44427,
+      "score": 65,
+      "oiChange2h": 0.012613373546406903,
+      "takerBuySellRatio1h": 1.0659,
+      "fundingRate": -0.00624021,
+      "basis": -0.04083837946180302,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 5,
-  "usableCount": 4,
+  "universeCount": 4,
+  "usableCount": 3,
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-24T00:37:25.301658+00:00"
+  "generatedAt": "2026-12-24T06:59:43.207585+00:00"
 }
