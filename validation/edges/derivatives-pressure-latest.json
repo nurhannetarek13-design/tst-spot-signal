@@ -8,43 +8,54 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "ENAUSDT",
-      "price": 0.127,
-      "quoteVolume24h": 34543779.818334,
-      "score": 60,
-      "oiChange2h": -0.023074709603938537,
-      "takerBuySellRatio1h": 1.1323750000000001,
+      "symbol": "PUMPUSDT",
+      "price": 0.003244,
+      "quoteVolume24h": 21511950.231722,
+      "score": 90,
+      "oiChange2h": 0.057994807712480556,
+      "takerBuySellRatio1h": 1.1059,
       "fundingRate": 5e-05,
-      "basis": -0.000326059372096843,
+      "basis": 0.00015116178630036892,
+      "paperLongPressure": true
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.1315,
+      "quoteVolume24h": 34343123.409264,
+      "score": 60,
+      "oiChange2h": 0.007414537342441463,
+      "takerBuySellRatio1h": 0.911,
+      "fundingRate": 5e-05,
+      "basis": -1.559266779516122e-05,
       "paperLongPressure": false
     },
     {
       "symbol": "STRKUSDT",
-      "price": 0.06454,
-      "quoteVolume24h": 37967906.3041693,
+      "price": 0.0658,
+      "quoteVolume24h": 39974594.3243238,
       "score": 40,
-      "oiChange2h": -0.009170633402887485,
-      "takerBuySellRatio1h": 0.9959499999999999,
+      "oiChange2h": -0.0043629205703756835,
+      "takerBuySellRatio1h": 0.936625,
       "fundingRate": 5e-05,
-      "basis": -0.0006304588962955382,
+      "basis": -0.0007106732915115321,
       "paperLongPressure": false
     },
     {
       "symbol": "NEARUSDT",
-      "price": 2.188,
-      "quoteVolume24h": 32006890.0266,
+      "price": 2.247,
+      "quoteVolume24h": 31421001.9887,
       "score": 40,
-      "oiChange2h": -0.023699778019874218,
-      "takerBuySellRatio1h": 0.99845,
+      "oiChange2h": -0.0039634290351708845,
+      "takerBuySellRatio1h": 0.887925,
       "fundingRate": 0.0001,
-      "basis": -0.00048420073556865173,
+      "basis": -0.00044041049115062236,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 4,
-  "usableCount": 3,
+  "universeCount": 5,
+  "usableCount": 4,
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-24T20:26:46.143741+00:00"
+  "generatedAt": "2026-12-25T00:32:49.731442+00:00"
 }
