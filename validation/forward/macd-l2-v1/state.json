@@ -1,11 +1,11 @@
 {
   "closedTrades": [],
   "lastProcessedBar": {
-    "BTCUSDT": 1798158599999,
-    "ETHUSDT": 1798158599999,
-    "SOLUSDT": 1798158599999
+    "BTCUSDT": 1798181099999,
+    "ETHUSDT": 1798181099999,
+    "SOLUSDT": 1798181099999
   },
   "positions": {},
-  "updatedAt": "2026-12-25T00:34:08.383710+00:00",
+  "updatedAt": "2026-12-25T06:59:55.526385+00:00",
   "version": 1
 }
