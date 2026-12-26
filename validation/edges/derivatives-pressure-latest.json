@@ -8,32 +8,19 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "NEARUSDT",
-      "price": 2.271,
-      "quoteVolume24h": 20554443.1411,
-      "score": 90,
-      "oiChange2h": 0.017474485036435672,
-      "takerBuySellRatio1h": 1.23375,
-      "fundingRate": 0.0001,
-      "basis": -0.00025898260295109665,
-      "paperLongPressure": true
-    },
-    {
       "symbol": "CATIUSDT",
-      "price": 0.05178,
-      "quoteVolume24h": 22188111.986528,
+      "price": 0.04828,
+      "quoteVolume24h": 20025258.631295,
       "score": 40,
-      "oiChange2h": -0.07213435499022813,
-      "takerBuySellRatio1h": 0.971225,
+      "oiChange2h": -0.023206597970313547,
+      "takerBuySellRatio1h": 0.930925,
       "fundingRate": 5e-05,
-      "basis": -0.0010914714809687753,
+      "basis": 0.00037192783978312605,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 3,
-  "usableCount": 2,
-  "failures": {
-    "UUSDT": "NO_FUTURES_SERIES"
-  },
-  "generatedAt": "2026-12-26T06:26:28.362011+00:00"
+  "universeCount": 1,
+  "usableCount": 1,
+  "failures": {},
+  "generatedAt": "2026-12-26T13:36:07.814711+00:00"
 }
