@@ -1,12 +1,46 @@
 {
   "engine": "VECTORBT_CANDIDATE",
   "strategyId": "TST_CANDIDATE_VECTORBT_VALIDATOR_V1",
-  "status": "NO_CANDIDATE",
+  "status": "FAIL",
   "pass": false,
-  "candidateId": null,
-  "candidateFingerprint": null,
+  "independentEnginePass": false,
+  "candidateId": "PUBLIC_EDGE_LAB:HOLOUSDT:TS_MOMENTUM",
+  "candidateFingerprint": "47d4daea870e3a1ab59c",
+  "symbol": "HOLOUSDT",
+  "family": "TS_MOMENTUM",
+  "timeframe": "1h",
+  "params": {
+    "emaFast": 48,
+    "emaSlow": 120,
+    "retLookback": 24,
+    "retMin": 0.02,
+    "atrMin": 0.006,
+    "atrMax": 0.08,
+    "relvol": 0.8,
+    "holdBars": 24,
+    "sl": 0.03,
+    "tp": 0.06
+  },
+  "base": {
+    "trades": 29,
+    "wins": 9,
+    "winRate": 0.3103448275862069,
+    "netPnlUSDT": -1.3124324838322126,
+    "expectancyUSDT": -0.04525629254593837,
+    "profitFactor": 0.6319172712406619,
+    "maxDrawdownUSDT": 1.7803514220424415
+  },
+  "stress2x": {
+    "trades": 29,
+    "wins": 8,
+    "winRate": 0.27586206896551724,
+    "netPnlUSDT": -1.7896797059396259,
+    "expectancyUSDT": -0.06171309330826296,
+    "profitFactor": 0.5401685137912493,
+    "maxDrawdownUSDT": 2.0090239036317623
+  },
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-25T09:24:55.620171+00:00",
-  "notes": "No unified candidate; heavy VectorBT validation skipped."
+  "generatedAt": "2026-12-26T08:58:29.878898+00:00",
+  "notes": "Same unified candidate; next-bar entry; long-only; 5.5 USDT; realistic base and doubled friction."
 }
