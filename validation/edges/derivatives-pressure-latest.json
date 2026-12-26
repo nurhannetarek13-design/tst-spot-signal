@@ -8,25 +8,25 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "ENAUSDT",
-      "price": 0.1307,
-      "quoteVolume24h": 22318723.505361,
-      "score": 60,
-      "oiChange2h": 0.004397632017369091,
-      "takerBuySellRatio1h": 0.9731,
-      "fundingRate": 2.164e-05,
-      "basis": -0.0005986615228954495,
-      "paperLongPressure": false
+      "symbol": "NEARUSDT",
+      "price": 2.271,
+      "quoteVolume24h": 20554443.1411,
+      "score": 90,
+      "oiChange2h": 0.017474485036435672,
+      "takerBuySellRatio1h": 1.23375,
+      "fundingRate": 0.0001,
+      "basis": -0.00025898260295109665,
+      "paperLongPressure": true
     },
     {
-      "symbol": "STRKUSDT",
-      "price": 0.06275,
-      "quoteVolume24h": 22116592.9202046,
+      "symbol": "CATIUSDT",
+      "price": 0.05178,
+      "quoteVolume24h": 22188111.986528,
       "score": 40,
-      "oiChange2h": -0.0104394613676978,
-      "takerBuySellRatio1h": 0.967825,
-      "fundingRate": 3.656e-05,
-      "basis": -0.0009654147610785868,
+      "oiChange2h": -0.07213435499022813,
+      "takerBuySellRatio1h": 0.971225,
+      "fundingRate": 5e-05,
+      "basis": -0.0010914714809687753,
       "paperLongPressure": false
     }
   ],
@@ -35,5 +35,5 @@
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-26T00:26:20.629684+00:00"
+  "generatedAt": "2026-12-26T06:26:28.362011+00:00"
 }
