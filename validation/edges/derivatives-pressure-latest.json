@@ -8,19 +8,30 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
+      "symbol": "STRKUSDT",
+      "price": 0.05767,
+      "quoteVolume24h": 21797329.6068184,
+      "score": 40,
+      "oiChange2h": -0.04705434004076836,
+      "takerBuySellRatio1h": 0.734675,
+      "fundingRate": -1.372e-05,
+      "basis": -0.0007225407209624501,
+      "paperLongPressure": false
+    },
+    {
       "symbol": "NEARUSDT",
-      "price": 2.216,
-      "quoteVolume24h": 20501011.8773,
-      "score": 60,
-      "oiChange2h": 0.0023070472101400785,
-      "takerBuySellRatio1h": 1.033,
+      "price": 2.194,
+      "quoteVolume24h": 21628949.4476,
+      "score": 40,
+      "oiChange2h": -0.007106874043246392,
+      "takerBuySellRatio1h": 0.99695,
       "fundingRate": 0.0001,
-      "basis": -0.00047686504203081626,
+      "basis": -0.00047672201213466714,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 1,
-  "usableCount": 1,
+  "universeCount": 2,
+  "usableCount": 2,
   "failures": {},
-  "generatedAt": "2026-12-27T20:52:39.806813+00:00"
+  "generatedAt": "2026-12-28T00:31:42.919082+00:00"
 }
