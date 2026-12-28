@@ -8,30 +8,41 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "STRKUSDT",
-      "price": 0.05767,
-      "quoteVolume24h": 21797329.6068184,
+      "symbol": "NEARUSDT",
+      "price": 2.088,
+      "quoteVolume24h": 33984182.1504,
       "score": 40,
-      "oiChange2h": -0.04705434004076836,
-      "takerBuySellRatio1h": 0.734675,
-      "fundingRate": -1.372e-05,
-      "basis": -0.0007225407209624501,
+      "oiChange2h": -0.0021386203316576813,
+      "takerBuySellRatio1h": 0.8290500000000001,
+      "fundingRate": 2.288e-05,
+      "basis": -0.0009031920349512612,
       "paperLongPressure": false
     },
     {
-      "symbol": "NEARUSDT",
-      "price": 2.194,
-      "quoteVolume24h": 21628949.4476,
+      "symbol": "PUMPUSDT",
+      "price": 0.003048,
+      "quoteVolume24h": 21944158.617412,
       "score": 40,
-      "oiChange2h": -0.007106874043246392,
-      "takerBuySellRatio1h": 0.99695,
-      "fundingRate": 0.0001,
-      "basis": -0.00047672201213466714,
+      "oiChange2h": -0.04953463877877373,
+      "takerBuySellRatio1h": 0.921225,
+      "fundingRate": 5e-05,
+      "basis": -0.0010959119857991695,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.1208,
+      "quoteVolume24h": 21173255.546397,
+      "score": 40,
+      "oiChange2h": -0.006146778742210368,
+      "takerBuySellRatio1h": 0.7549,
+      "fundingRate": 5e-05,
+      "basis": -0.0005731002913094141,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 2,
-  "usableCount": 2,
+  "universeCount": 3,
+  "usableCount": 3,
   "failures": {},
-  "generatedAt": "2026-12-28T00:31:42.919082+00:00"
+  "generatedAt": "2026-12-28T07:41:00.656868+00:00"
 }
