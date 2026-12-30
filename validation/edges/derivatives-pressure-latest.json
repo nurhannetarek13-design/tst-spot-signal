@@ -9,51 +9,62 @@
   "candidates": [
     {
       "symbol": "NEARUSDT",
-      "price": 2.444,
-      "quoteVolume24h": 59835157.0458,
-      "score": 70,
-      "oiChange2h": -0.0015959165363200745,
-      "takerBuySellRatio1h": 1.298225,
+      "price": 2.428,
+      "quoteVolume24h": 76073646.1372,
+      "score": 60,
+      "oiChange2h": -0.006549278911999967,
+      "takerBuySellRatio1h": 1.09095,
       "fundingRate": 0.0001,
-      "basis": -0.00017919015283807127,
+      "basis": -0.00027377118499261055,
       "paperLongPressure": false
     },
     {
       "symbol": "STRKUSDT",
-      "price": 0.0668,
-      "quoteVolume24h": 40666826.3352003,
-      "score": 70,
-      "oiChange2h": 0.0224928575483776,
-      "takerBuySellRatio1h": 0.9747,
-      "fundingRate": 4.045e-05,
-      "basis": -0.0012213265561359377,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "ENAUSDT",
-      "price": 0.1258,
-      "quoteVolume24h": 23457424.830433,
+      "price": 0.07181,
+      "quoteVolume24h": 48085500.0121444,
       "score": 60,
-      "oiChange2h": 0.01434458703598196,
-      "takerBuySellRatio1h": 0.972775,
+      "oiChange2h": 0.012056074812600848,
+      "takerBuySellRatio1h": 1.017075,
       "fundingRate": 5e-05,
-      "basis": -0.0006430230764210565,
+      "basis": -0.0006549112919453925,
       "paperLongPressure": false
     },
     {
       "symbol": "HOMEUSDT",
-      "price": 0.01404,
-      "quoteVolume24h": 50566303.2509,
+      "price": 0.01401,
+      "quoteVolume24h": 35615299.21182,
       "score": 40,
-      "oiChange2h": -0.10347593675789446,
-      "takerBuySellRatio1h": 0.815425,
+      "oiChange2h": -0.061581345010325306,
+      "takerBuySellRatio1h": 0.9427,
+      "fundingRate": 0.00015227,
+      "basis": 0.0025096774792889853,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "ENAUSDT",
+      "price": 0.1219,
+      "quoteVolume24h": 30725027.173394,
+      "score": 40,
+      "oiChange2h": -0.014900141834075953,
+      "takerBuySellRatio1h": 0.92105,
       "fundingRate": 5e-05,
-      "basis": 0.0013395847287340779,
+      "basis": -0.0006909389707215885,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "REDUSDT",
+      "price": 0.12604,
+      "quoteVolume24h": 26083345.745067,
+      "score": 25,
+      "oiChange2h": -0.07738672652846756,
+      "takerBuySellRatio1h": 0.955475,
+      "fundingRate": -0.01418443,
+      "basis": -0.026583836933823934,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 4,
-  "usableCount": 4,
+  "universeCount": 5,
+  "usableCount": 5,
   "failures": {},
-  "generatedAt": "2026-12-30T11:30:24.157161+00:00"
+  "generatedAt": "2026-12-30T18:58:56.894345+00:00"
 }
