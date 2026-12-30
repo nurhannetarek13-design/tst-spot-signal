@@ -404,47 +404,45 @@
     "\u725b\u6765USDT"
   ],
   "newListingsScreened": [
-    "MONUSDT",
     "PREDICTUSDT"
   ],
   "deepValidatedSymbols": [
-    "RVNUSDT",
-    "NOTUSDT",
     "VTHOUSDT",
-    "MANTRAUSDT",
-    "COOKIEUSDT",
+    "NOTUSDT",
+    "RVNUSDT",
     "HOMEUSDT",
-    "ARPAUSDT",
-    "BTTCUSDT",
-    "DIAUSDT",
-    "WIFUSDT",
-    "PORTOUSDT",
-    "EGLDUSDT",
-    "JTOUSDT",
-    "WLDUSDT",
-    "CITYUSDT",
-    "FRAXUSDT",
-    "LISTAUSDT",
-    "WLFIUSDT",
-    "ARKUSDT",
-    "NIGHTUSDT",
-    "STRKUSDT",
-    "SEIUSDT",
     "MEMEUSDT",
-    "REQUSDT",
-    "COTIUSDT",
-    "ADAUSDT",
-    "QNTUSDT",
+    "COOKIEUSDT",
+    "BANKUSDT",
+    "AIUSDT",
+    "BTTCUSDT",
+    "REDUSDT",
+    "PORTOUSDT",
+    "WIFUSDT",
+    "ARPAUSDT",
+    "EGLDUSDT",
+    "MANTRAUSDT",
     "DCRUSDT",
+    "JTOUSDT",
+    "FRAXUSDT",
+    "WAXPUSDT",
+    "WLFIUSDT",
+    "LISTAUSDT",
+    "ADAUSDT",
     "REUSDT",
-    "SFPUSDT",
-    "BMTUSDT",
     "GPSUSDT",
-    "ANIMEUSDT",
-    "MMTUSDT",
-    "WBETHUSDT",
-    "PREDICTUSDT",
-    "MONUSDT"
+    "DASHUSDT",
+    "WLDUSDT",
+    "SAGAUSDT",
+    "REQUSDT",
+    "ILVUSDT",
+    "ESPUSDT",
+    "SAPIENUSDT",
+    "QNTUSDT",
+    "BANANAUSDT",
+    "BMTUSDT",
+    "ZAMAUSDT",
+    "PREDICTUSDT"
   ],
   "screenDays": 30,
   "deepDays": 120,
@@ -462,52 +460,238 @@
   ],
   "selected": null,
   "selectedPaperCandidate": {
-    "family": "MEAN_REVERSION",
+    "family": "BTC_LEAD_LAG",
     "params": {
-      "bb": 2.0,
-      "rsi_in": 34,
-      "rsi_out": 50,
-      "sl": 0.015,
-      "tp": 0.025
+      "btc_ret": 0.007,
+      "alt_lag": 0.001,
+      "relvol": 1.1,
+      "sl": 0.018,
+      "tp": 0.035
     },
-    "symbol": "BTTCUSDT",
-    "candidateId": "VBT-BTTCUSDT-MEAN_REVERSION-029",
+    "symbol": "NOTUSDT",
+    "candidateId": "VBT-NOTUSDT-BTC_LEAD_LAG-054",
     "validation": {
-      "trades": 41,
-      "wins": 34,
-      "winRate": 0.8292682926829268,
-      "netPnlUSDT": 5.0573545696490605,
-      "expectancyUSDT": 0.12335011145485514,
-      "profitFactor": 7.529665591856763,
-      "maxDrawdownUSDT": 0.3899310344827578
+      "trades": 3,
+      "wins": 2,
+      "winRate": 0.6666666666666666,
+      "netPnlUSDT": 0.08552634103791032,
+      "expectancyUSDT": 0.028508780345970108,
+      "profitFactor": 3.331991715883649,
+      "maxDrawdownUSDT": 0.03667523364485978
     },
-    "score": 13.117528596125242,
+    "score": 8.687514882063105,
     "isNewListing": false,
     "historyDays": 119.98958333333333,
-    "quoteVolume24h": 296040.47049611,
+    "quoteVolume24h": 516838.793718,
     "holdoutBase": {
-      "trades": 31,
-      "wins": 31,
-      "winRate": 1.0,
-      "netPnlUSDT": 4.399072930958991,
-      "expectancyUSDT": 0.14190557841803197,
-      "profitFactor": 999.0,
-      "maxDrawdownUSDT": 0.0
+      "trades": 20,
+      "wins": 2,
+      "winRate": 0.1,
+      "netPnlUSDT": 4.464140470476802,
+      "expectancyUSDT": 0.2232070235238401,
+      "profitFactor": 5.129727914598808,
+      "maxDrawdownUSDT": 0.708334179750407
     },
     "holdoutStress2x": {
-      "trades": 31,
-      "wins": 31,
-      "winRate": 1.0,
-      "netPnlUSDT": 4.053328113210282,
-      "expectancyUSDT": 0.13075251978097682,
-      "profitFactor": 999.0,
-      "maxDrawdownUSDT": 0.0
+      "trades": 20,
+      "wins": 2,
+      "winRate": 0.1,
+      "netPnlUSDT": 4.239451641177025,
+      "expectancyUSDT": 0.21197258205885125,
+      "profitFactor": 4.317013329884496,
+      "maxDrawdownUSDT": 0.8397572686595658
     },
     "liveEligible": false,
     "paperCandidate": true,
     "discoveryPass": false
   },
   "newListingWatch": [
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 1.6,
+        "rsi_in": 28,
+        "rsi_out": 50,
+        "sl": 0.015,
+        "tp": 0.025
+      },
+      "symbol": "PREDICTUSDT",
+      "candidateId": "VBT-PREDICTUSDT-MEAN_REVERSION-017",
+      "validation": {
+        "trades": 3,
+        "wins": 2,
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.11992557788584676,
+        "expectancyUSDT": 0.03997519262861559,
+        "profitFactor": 4.880855564131934,
+        "maxDrawdownUSDT": 0.03090184004636401
+      },
+      "score": 9.148192061128396,
+      "isNewListing": true,
+      "historyDays": 18.927083333333332,
+      "quoteVolume24h": 1073926.70811,
+      "holdoutBase": {
+        "trades": 2,
+        "wins": 2,
+        "winRate": 1.0,
+        "netPnlUSDT": 0.10897770720298913,
+        "expectancyUSDT": 0.054488853601494566,
+        "profitFactor": 999.0,
+        "maxDrawdownUSDT": 0.0
+      },
+      "holdoutStress2x": {
+        "trades": 2,
+        "wins": 1,
+        "winRate": 0.5,
+        "netPnlUSDT": 0.08684659838697013,
+        "expectancyUSDT": 0.04342329919348507,
+        "profitFactor": 9.170465510155013,
+        "maxDrawdownUSDT": 0.010629332965059227
+      },
+      "liveEligible": false,
+      "paperCandidate": false,
+      "discoveryPass": false
+    }
+  ],
+  "finalists": [
+    {
+      "family": "BTC_LEAD_LAG",
+      "params": {
+        "btc_ret": 0.007,
+        "alt_lag": 0.001,
+        "relvol": 1.1,
+        "sl": 0.018,
+        "tp": 0.035
+      },
+      "symbol": "NOTUSDT",
+      "candidateId": "VBT-NOTUSDT-BTC_LEAD_LAG-054",
+      "validation": {
+        "trades": 3,
+        "wins": 2,
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.08552634103791032,
+        "expectancyUSDT": 0.028508780345970108,
+        "profitFactor": 3.331991715883649,
+        "maxDrawdownUSDT": 0.03667523364485978
+      },
+      "score": 8.687514882063105,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 516838.793718,
+      "holdoutBase": {
+        "trades": 20,
+        "wins": 2,
+        "winRate": 0.1,
+        "netPnlUSDT": 4.464140470476802,
+        "expectancyUSDT": 0.2232070235238401,
+        "profitFactor": 5.129727914598808,
+        "maxDrawdownUSDT": 0.708334179750407
+      },
+      "holdoutStress2x": {
+        "trades": 20,
+        "wins": 2,
+        "winRate": 0.1,
+        "netPnlUSDT": 4.239451641177025,
+        "expectancyUSDT": 0.21197258205885125,
+        "profitFactor": 4.317013329884496,
+        "maxDrawdownUSDT": 0.8397572686595658
+      },
+      "liveEligible": false,
+      "paperCandidate": true,
+      "discoveryPass": false
+    },
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 2.0,
+        "rsi_in": 28,
+        "rsi_out": 50,
+        "sl": 0.02,
+        "tp": 0.025
+      },
+      "symbol": "VTHOUSDT",
+      "candidateId": "VBT-VTHOUSDT-MEAN_REVERSION-026",
+      "validation": {
+        "trades": 17,
+        "wins": 10,
+        "winRate": 0.5882352941176471,
+        "netPnlUSDT": -0.053843497535454976,
+        "expectancyUSDT": -0.0031672645609091164,
+        "profitFactor": 0.9459861079122132,
+        "maxDrawdownUSDT": 0.6752993809452709
+      },
+      "score": 2.341919904013323,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 359179.094426,
+      "holdoutBase": {
+        "trades": 7,
+        "wins": 3,
+        "winRate": 0.42857142857142855,
+        "netPnlUSDT": 1.2116601786884373,
+        "expectancyUSDT": 0.17309431124120533,
+        "profitFactor": 4.1755992813048906,
+        "maxDrawdownUSDT": 0.2543559503438206
+      },
+      "holdoutStress2x": {
+        "trades": 7,
+        "wins": 3,
+        "winRate": 0.42857142857142855,
+        "netPnlUSDT": 1.1333702285596203,
+        "expectancyUSDT": 0.16191003265137432,
+        "profitFactor": 3.665402942344294,
+        "maxDrawdownUSDT": 0.32016740584898185
+      },
+      "liveEligible": false,
+      "paperCandidate": true,
+      "discoveryPass": false
+    },
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 1.6,
+        "rsi_in": 28,
+        "rsi_out": 50,
+        "sl": 0.015,
+        "tp": 0.025
+      },
+      "symbol": "BTTCUSDT",
+      "candidateId": "VBT-BTTCUSDT-MEAN_REVERSION-017",
+      "validation": {
+        "trades": 27,
+        "wins": 23,
+        "winRate": 0.8518518518518519,
+        "netPnlUSDT": 3.7602828312095204,
+        "expectancyUSDT": 0.1392697344892415,
+        "profitFactor": 19.289051750393252,
+        "maxDrawdownUSDT": 0.18360294117647002
+      },
+      "score": 13.546528350157896,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 131287.37547126,
+      "holdoutBase": {
+        "trades": 28,
+        "wins": 28,
+        "winRate": 1.0,
+        "netPnlUSDT": 3.919112669683264,
+        "expectancyUSDT": 0.13996830963154513,
+        "profitFactor": 999.0,
+        "maxDrawdownUSDT": 0.0
+      },
+      "holdoutStress2x": {
+        "trades": 28,
+        "wins": 28,
+        "winRate": 1.0,
+        "netPnlUSDT": 3.606881325669567,
+        "expectancyUSDT": 0.12881719020248453,
+        "profitFactor": 999.0,
+        "maxDrawdownUSDT": 0.0
+      },
+      "liveEligible": false,
+      "paperCandidate": true,
+      "discoveryPass": false
+    },
     {
       "family": "VOLUME_ANOMALY",
       "params": {
@@ -517,178 +701,38 @@
         "sl": 0.018,
         "tp": 0.035
       },
-      "symbol": "PREDICTUSDT",
-      "candidateId": "VBT-PREDICTUSDT-VOLUME_ANOMALY-063",
+      "symbol": "SAPIENUSDT",
+      "candidateId": "VBT-SAPIENUSDT-VOLUME_ANOMALY-063",
       "validation": {
-        "trades": 3,
-        "wins": 2,
-        "winRate": 0.6666666666666666,
-        "netPnlUSDT": 0.28413863359369285,
-        "expectancyUSDT": 0.09471287786456428,
-        "profitFactor": 3.7884369155089206,
-        "maxDrawdownUSDT": 0.10189889253486462
+        "trades": 14,
+        "wins": 4,
+        "winRate": 0.2857142857142857,
+        "netPnlUSDT": -0.3344608277370672,
+        "expectancyUSDT": -0.02389005912407623,
+        "profitFactor": 0.6571994807300391,
+        "maxDrawdownUSDT": 0.37264914343275574
       },
-      "score": 11.312850502195369,
-      "isNewListing": true,
-      "historyDays": 17.947916666666668,
-      "quoteVolume24h": 1614603.30128,
-      "holdoutBase": {
-        "trades": 1,
-        "wins": 1,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.19186466675716063,
-        "expectancyUSDT": 0.19186466675716063,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
-      },
-      "holdoutStress2x": {
-        "trades": 1,
-        "wins": 1,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.18066159902266896,
-        "expectancyUSDT": 0.18066159902266896,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "BTC_LEAD_LAG",
-      "params": {
-        "btc_ret": 0.004,
-        "alt_lag": 0.001,
-        "relvol": 1.1,
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "MONUSDT",
-      "candidateId": "VBT-MONUSDT-BTC_LEAD_LAG-050",
-      "validation": {
-        "trades": 3,
-        "wins": 3,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.4082172057689013,
-        "expectancyUSDT": 0.1360724019229671,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
-      },
-      "score": 13.002896076918685,
-      "isNewListing": true,
-      "historyDays": 26.947916666666668,
-      "quoteVolume24h": 4827773.104176,
-      "holdoutBase": {
-        "trades": 9,
-        "wins": 2,
-        "winRate": 0.2222222222222222,
-        "netPnlUSDT": -0.08684713727171024,
-        "expectancyUSDT": -0.009649681919078916,
-        "profitFactor": 0.8218441212713812,
-        "maxDrawdownUSDT": 0.38692737933060956
-      },
-      "holdoutStress2x": {
-        "trades": 9,
-        "wins": 2,
-        "winRate": 0.2222222222222222,
-        "netPnlUSDT": -0.18585930229946618,
-        "expectancyUSDT": -0.020651033588829575,
-        "profitFactor": 0.670501653039262,
-        "maxDrawdownUSDT": 0.44159511969163995
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    }
-  ],
-  "finalists": [
-    {
-      "family": "MEAN_REVERSION",
-      "params": {
-        "bb": 2.0,
-        "rsi_in": 34,
-        "rsi_out": 50,
-        "sl": 0.015,
-        "tp": 0.025
-      },
-      "symbol": "BTTCUSDT",
-      "candidateId": "VBT-BTTCUSDT-MEAN_REVERSION-029",
-      "validation": {
-        "trades": 41,
-        "wins": 34,
-        "winRate": 0.8292682926829268,
-        "netPnlUSDT": 5.0573545696490605,
-        "expectancyUSDT": 0.12335011145485514,
-        "profitFactor": 7.529665591856763,
-        "maxDrawdownUSDT": 0.3899310344827578
-      },
-      "score": 13.117528596125242,
+      "score": 0.8369691366605841,
       "isNewListing": false,
       "historyDays": 119.98958333333333,
-      "quoteVolume24h": 296040.47049611,
+      "quoteVolume24h": 879528.025291,
       "holdoutBase": {
-        "trades": 31,
-        "wins": 31,
-        "winRate": 1.0,
-        "netPnlUSDT": 4.399072930958991,
-        "expectancyUSDT": 0.14190557841803197,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
+        "trades": 34,
+        "wins": 17,
+        "winRate": 0.5,
+        "netPnlUSDT": 2.9201289972349533,
+        "expectancyUSDT": 0.08588614697749863,
+        "profitFactor": 2.5566306779501713,
+        "maxDrawdownUSDT": 0.6922374277695198
       },
       "holdoutStress2x": {
-        "trades": 31,
-        "wins": 31,
-        "winRate": 1.0,
-        "netPnlUSDT": 4.053328113210282,
-        "expectancyUSDT": 0.13075251978097682,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
-      },
-      "liveEligible": false,
-      "paperCandidate": true,
-      "discoveryPass": false
-    },
-    {
-      "family": "BTC_LEAD_LAG",
-      "params": {
-        "btc_ret": 0.004,
-        "alt_lag": 0.001,
-        "relvol": 1.1,
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "NOTUSDT",
-      "candidateId": "VBT-NOTUSDT-BTC_LEAD_LAG-050",
-      "validation": {
-        "trades": 3,
-        "wins": 2,
-        "winRate": 0.6666666666666666,
-        "netPnlUSDT": 0.08489445368080364,
-        "expectancyUSDT": 0.028298151226934548,
-        "profitFactor": 3.8037452110816585,
-        "maxDrawdownUSDT": 0.03027894736842089
-      },
-      "score": 8.681328417498435,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 572269.715043,
-      "holdoutBase": {
-        "trades": 33,
-        "wins": 7,
-        "winRate": 0.21212121212121213,
-        "netPnlUSDT": 4.401997524147754,
-        "expectancyUSDT": 0.13339386436811376,
-        "profitFactor": 4.109776940363181,
-        "maxDrawdownUSDT": 0.6720909582957271
-      },
-      "holdoutStress2x": {
-        "trades": 33,
-        "wins": 7,
-        "winRate": 0.21212121212121213,
-        "netPnlUSDT": 4.034227756856316,
-        "expectancyUSDT": 0.12224932596534291,
-        "profitFactor": 3.3725111229490774,
-        "maxDrawdownUSDT": 0.8586053817608964
+        "trades": 34,
+        "wins": 17,
+        "winRate": 0.5,
+        "netPnlUSDT": 2.5428315708112943,
+        "expectancyUSDT": 0.07478916384739101,
+        "profitFactor": 2.2336425059352103,
+        "maxDrawdownUSDT": 0.7576105634774584
       },
       "liveEligible": false,
       "paperCandidate": true,
@@ -709,15 +753,15 @@
         "trades": 11,
         "wins": 8,
         "winRate": 0.7272727272727273,
-        "netPnlUSDT": 0.19166608868971002,
-        "expectancyUSDT": 0.01742418988088273,
-        "profitFactor": 1.4601708508642368,
+        "netPnlUSDT": 0.4178130775104824,
+        "expectancyUSDT": 0.037983007046407495,
+        "profitFactor": 2.003126847814296,
         "maxDrawdownUSDT": 0.18682400000000016
       },
-      "score": 4.502006322395901,
+      "score": 6.68174900139204,
       "isNewListing": false,
       "historyDays": 119.98958333333333,
-      "quoteVolume24h": 63203.11299,
+      "quoteVolume24h": 63285.5439,
       "holdoutBase": {
         "trades": 7,
         "wins": 5,
@@ -743,98 +787,6 @@
     {
       "family": "BTC_LEAD_LAG",
       "params": {
-        "btc_ret": 0.007,
-        "alt_lag": 0.003,
-        "relvol": 1.1,
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "STRKUSDT",
-      "candidateId": "VBT-STRKUSDT-BTC_LEAD_LAG-056",
-      "validation": {
-        "trades": 4,
-        "wins": 2,
-        "winRate": 0.5,
-        "netPnlUSDT": 0.117426101292674,
-        "expectancyUSDT": 0.0293565253231685,
-        "profitFactor": 2.071342645235308,
-        "maxDrawdownUSDT": 0.10960648473662013
-      },
-      "score": 6.394255356357193,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 13732120.1282777,
-      "holdoutBase": {
-        "trades": 16,
-        "wins": 10,
-        "winRate": 0.625,
-        "netPnlUSDT": 0.9404246293809391,
-        "expectancyUSDT": 0.05877653933630869,
-        "profitFactor": 2.3180858615924382,
-        "maxDrawdownUSDT": 0.1712771194165914
-      },
-      "holdoutStress2x": {
-        "trades": 16,
-        "wins": 10,
-        "winRate": 0.625,
-        "netPnlUSDT": 0.7633070872093866,
-        "expectancyUSDT": 0.04770669295058666,
-        "profitFactor": 1.9800696974810355,
-        "maxDrawdownUSDT": 0.18211668185961782
-      },
-      "liveEligible": true,
-      "paperCandidate": true,
-      "discoveryPass": false
-    },
-    {
-      "family": "MEAN_REVERSION",
-      "params": {
-        "bb": 1.6,
-        "rsi_in": 34,
-        "rsi_out": 55,
-        "sl": 0.02,
-        "tp": 0.025
-      },
-      "symbol": "VTHOUSDT",
-      "candidateId": "VBT-VTHOUSDT-MEAN_REVERSION-024",
-      "validation": {
-        "trades": 39,
-        "wins": 22,
-        "winRate": 0.5641025641025641,
-        "netPnlUSDT": -0.41674662221023306,
-        "expectancyUSDT": -0.010685810825903412,
-        "profitFactor": 0.7693003708602411,
-        "maxDrawdownUSDT": 0.8548960740522666
-      },
-      "score": 1.9766048681961725,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 1011360.092119,
-      "holdoutBase": {
-        "trades": 24,
-        "wins": 14,
-        "winRate": 0.5833333333333334,
-        "netPnlUSDT": 1.1844040301214298,
-        "expectancyUSDT": 0.049350167921726244,
-        "profitFactor": 2.4551733377077145,
-        "maxDrawdownUSDT": 0.49177314961968965
-      },
-      "holdoutStress2x": {
-        "trades": 24,
-        "wins": 13,
-        "winRate": 0.5416666666666666,
-        "netPnlUSDT": 0.9189541762374244,
-        "expectancyUSDT": 0.03828975734322602,
-        "profitFactor": 1.9893603027874853,
-        "maxDrawdownUSDT": 0.5955284470249208
-      },
-      "liveEligible": false,
-      "paperCandidate": true,
-      "discoveryPass": false
-    },
-    {
-      "family": "BTC_LEAD_LAG",
-      "params": {
         "btc_ret": 0.004,
         "alt_lag": 0.001,
         "relvol": 1.1,
@@ -844,81 +796,35 @@
       "symbol": "COOKIEUSDT",
       "candidateId": "VBT-COOKIEUSDT-BTC_LEAD_LAG-050",
       "validation": {
-        "trades": 5,
-        "wins": 2,
+        "trades": 4,
+        "wins": 3,
+        "winRate": 0.75,
+        "netPnlUSDT": 0.2446228875091045,
+        "expectancyUSDT": 0.06115572187727612,
+        "profitFactor": 61.87532410108146,
+        "maxDrawdownUSDT": 0.004018424396442094
+      },
+      "score": 10.02482242655229,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 46943.504216,
+      "holdoutBase": {
+        "trades": 30,
+        "wins": 12,
         "winRate": 0.4,
-        "netPnlUSDT": 0.11440638269743977,
-        "expectancyUSDT": 0.022881276539487953,
-        "profitFactor": 3.401392765020561,
-        "maxDrawdownUSDT": 0.043623254367614744
-      },
-      "score": 8.499982922550853,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 30305.497517,
-      "holdoutBase": {
-        "trades": 34,
-        "wins": 15,
-        "winRate": 0.4411764705882353,
-        "netPnlUSDT": 1.3935985334283425,
-        "expectancyUSDT": 0.040988192159657134,
-        "profitFactor": 2.723554457885111,
-        "maxDrawdownUSDT": 0.24577352307400102
+        "netPnlUSDT": 1.1014558777103418,
+        "expectancyUSDT": 0.036715195923678064,
+        "profitFactor": 2.4664484052949005,
+        "maxDrawdownUSDT": 0.2655088171916473
       },
       "holdoutStress2x": {
-        "trades": 34,
-        "wins": 15,
-        "winRate": 0.4411764705882353,
-        "netPnlUSDT": 1.017829165527013,
-        "expectancyUSDT": 0.029936151927265092,
-        "profitFactor": 2.0008540630097675,
-        "maxDrawdownUSDT": 0.33228165204912286
-      },
-      "liveEligible": false,
-      "paperCandidate": true,
-      "discoveryPass": false
-    },
-    {
-      "family": "VOLUME_ANOMALY",
-      "params": {
-        "shock": 0.012,
-        "relvol": 1.6,
-        "mode": "REVERSAL",
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "BMTUSDT",
-      "candidateId": "VBT-BMTUSDT-VOLUME_ANOMALY-058",
-      "validation": {
-        "trades": 23,
-        "wins": 15,
-        "winRate": 0.6521739130434783,
-        "netPnlUSDT": 0.13633821973521598,
-        "expectancyUSDT": 0.0059277486841398256,
-        "profitFactor": 1.105202212316713,
-        "maxDrawdownUSDT": 0.549751484205987
-      },
-      "score": 3.26770245868528,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 705017.941097,
-      "holdoutBase": {
-        "trades": 15,
-        "wins": 11,
-        "winRate": 0.7333333333333333,
-        "netPnlUSDT": 0.6021097485925109,
-        "expectancyUSDT": 0.04014064990616739,
-        "profitFactor": 2.5772027208449724,
-        "maxDrawdownUSDT": 0.12845961995249436
-      },
-      "holdoutStress2x": {
-        "trades": 15,
-        "wins": 11,
-        "winRate": 0.7333333333333333,
-        "netPnlUSDT": 0.4363418709662923,
-        "expectancyUSDT": 0.029089458064419486,
-        "profitFactor": 2.0256733922701575,
-        "maxDrawdownUSDT": 0.1475870190056054
+        "trades": 30,
+        "wins": 12,
+        "winRate": 0.4,
+        "netPnlUSDT": 0.7700229889438648,
+        "expectancyUSDT": 0.025667432964795494,
+        "profitFactor": 1.8117889105397549,
+        "maxDrawdownUSDT": 0.33130910866593033
       },
       "liveEligible": false,
       "paperCandidate": true,
@@ -930,44 +836,182 @@
         "bb": 1.6,
         "rsi_in": 28,
         "rsi_out": 55,
-        "sl": 0.02,
+        "sl": 0.015,
         "tp": 0.025
       },
       "symbol": "WLDUSDT",
-      "candidateId": "VBT-WLDUSDT-MEAN_REVERSION-020",
+      "candidateId": "VBT-WLDUSDT-MEAN_REVERSION-019",
       "validation": {
-        "trades": 24,
-        "wins": 16,
-        "winRate": 0.6666666666666666,
-        "netPnlUSDT": 0.12091738827115847,
-        "expectancyUSDT": 0.005038224511298269,
-        "profitFactor": 1.086629756433386,
-        "maxDrawdownUSDT": 0.6242698702237117
+        "trades": 25,
+        "wins": 14,
+        "winRate": 0.56,
+        "netPnlUSDT": 0.07895650682307423,
+        "expectancyUSDT": 0.0031582602729229694,
+        "profitFactor": 1.0542785758968354,
+        "maxDrawdownUSDT": 0.5960401908826984
       },
-      "score": 3.1796089169570965,
+      "score": 3.0534127838500624,
       "isNewListing": false,
       "historyDays": 119.98958333333333,
-      "quoteVolume24h": 6634213.63404,
+      "quoteVolume24h": 11491294.5,
       "holdoutBase": {
-        "trades": 11,
+        "trades": 12,
         "wins": 9,
-        "winRate": 0.8181818181818182,
-        "netPnlUSDT": 0.35421447251335586,
-        "expectancyUSDT": 0.032201315683032354,
-        "profitFactor": 2.181980298235567,
-        "maxDrawdownUSDT": 0.29967882970817616
+        "winRate": 0.75,
+        "netPnlUSDT": 0.3462702710936374,
+        "expectancyUSDT": 0.02885585592446978,
+        "profitFactor": 2.1256318157455354,
+        "maxDrawdownUSDT": 0.271617031955367
       },
       "holdoutStress2x": {
-        "trades": 11,
+        "trades": 12,
         "wins": 9,
-        "winRate": 0.8181818181818182,
-        "netPnlUSDT": 0.23273878235067988,
-        "expectancyUSDT": 0.02115807112278908,
-        "profitFactor": 1.724138613050355,
-        "maxDrawdownUSDT": 0.3214008729216815
+        "winRate": 0.75,
+        "netPnlUSDT": 0.2137915220735237,
+        "expectancyUSDT": 0.017815960172793643,
+        "profitFactor": 1.6281554127068556,
+        "maxDrawdownUSDT": 0.2933671650565128
       },
       "liveEligible": true,
       "paperCandidate": true,
+      "discoveryPass": false
+    },
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 1.6,
+        "rsi_in": 28,
+        "rsi_out": 50,
+        "sl": 0.015,
+        "tp": 0.025
+      },
+      "symbol": "SAGAUSDT",
+      "candidateId": "VBT-SAGAUSDT-MEAN_REVERSION-017",
+      "validation": {
+        "trades": 22,
+        "wins": 14,
+        "winRate": 0.6363636363636364,
+        "netPnlUSDT": 0.22013416507020675,
+        "expectancyUSDT": 0.010006098412282125,
+        "profitFactor": 1.1788084292669474,
+        "maxDrawdownUSDT": 0.7789984538580826
+      },
+      "score": 3.5146155508083248,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 4848479.983311,
+      "holdoutBase": {
+        "trades": 17,
+        "wins": 10,
+        "winRate": 0.5882352941176471,
+        "netPnlUSDT": 0.47822343493379516,
+        "expectancyUSDT": 0.028130790290223244,
+        "profitFactor": 1.9813696769369726,
+        "maxDrawdownUSDT": 0.2417060414313319
+      },
+      "holdoutStress2x": {
+        "trades": 17,
+        "wins": 7,
+        "winRate": 0.4117647058823529,
+        "netPnlUSDT": 0.29055754560953717,
+        "expectancyUSDT": 0.017091620329972773,
+        "profitFactor": 1.5029821383202662,
+        "maxDrawdownUSDT": 0.2855081374859552
+      },
+      "liveEligible": false,
+      "paperCandidate": true,
+      "discoveryPass": false
+    },
+    {
+      "family": "BTC_LEAD_LAG",
+      "params": {
+        "btc_ret": 0.007,
+        "alt_lag": 0.001,
+        "relvol": 1.1,
+        "sl": 0.018,
+        "tp": 0.035
+      },
+      "symbol": "ESPUSDT",
+      "candidateId": "VBT-ESPUSDT-BTC_LEAD_LAG-054",
+      "validation": {
+        "trades": 3,
+        "wins": 2,
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.3589665657844141,
+        "expectancyUSDT": 0.11965552192813804,
+        "profitFactor": 15.855042082971273,
+        "maxDrawdownUSDT": 0.0241646279949558
+      },
+      "score": 12.337763257327289,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 354342.00582,
+      "holdoutBase": {
+        "trades": 13,
+        "wins": 6,
+        "winRate": 0.46153846153846156,
+        "netPnlUSDT": 0.22154849332398371,
+        "expectancyUSDT": 0.017042191794152593,
+        "profitFactor": 1.6221472124562106,
+        "maxDrawdownUSDT": 0.3095589246309424
+      },
+      "holdoutStress2x": {
+        "trades": 13,
+        "wins": 6,
+        "winRate": 0.46153846153846156,
+        "netPnlUSDT": 0.07818357991725308,
+        "expectancyUSDT": 0.006014121532096391,
+        "profitFactor": 1.1806361192455719,
+        "maxDrawdownUSDT": 0.3863261329145951
+      },
+      "liveEligible": false,
+      "paperCandidate": true,
+      "discoveryPass": false
+    },
+    {
+      "family": "VOLUME_ANOMALY",
+      "params": {
+        "shock": 0.02,
+        "relvol": 1.6,
+        "mode": "REVERSAL",
+        "sl": 0.018,
+        "tp": 0.035
+      },
+      "symbol": "BANKUSDT",
+      "candidateId": "VBT-BANKUSDT-VOLUME_ANOMALY-062",
+      "validation": {
+        "trades": 24,
+        "wins": 15,
+        "winRate": 0.625,
+        "netPnlUSDT": 0.2358046929507739,
+        "expectancyUSDT": 0.009825195539615578,
+        "profitFactor": 1.1593740404308703,
+        "maxDrawdownUSDT": 0.6197667096991462
+      },
+      "score": 3.554524574267098,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 11411587.27189,
+      "holdoutBase": {
+        "trades": 3,
+        "wins": 2,
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.24651215347057784,
+        "expectancyUSDT": 0.08217071782352595,
+        "profitFactor": 2.79529192633019,
+        "maxDrawdownUSDT": 0.13731034482758506
+      },
+      "holdoutStress2x": {
+        "trades": 3,
+        "wins": 2,
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.21323236152516184,
+        "expectancyUSDT": 0.07107745384172061,
+        "profitFactor": 2.43897110244254,
+        "maxDrawdownUSDT": 0.14818390804597587
+      },
+      "liveEligible": true,
+      "paperCandidate": false,
       "discoveryPass": false
     },
     {
@@ -982,174 +1026,127 @@
       "symbol": "REQUSDT",
       "candidateId": "VBT-REQUSDT-VOLUME_ANOMALY-060",
       "validation": {
-        "trades": 17,
+        "trades": 19,
         "wins": 10,
-        "winRate": 0.5882352941176471,
-        "netPnlUSDT": 0.23586028285478702,
-        "expectancyUSDT": 0.013874134285575707,
-        "profitFactor": 1.2127934770676223,
+        "winRate": 0.5263157894736842,
+        "netPnlUSDT": 0.03548222505900128,
+        "expectancyUSDT": 0.0018674855294211201,
+        "profitFactor": 1.0243129720922313,
         "maxDrawdownUSDT": 0.526631330129192
       },
-      "score": 3.742628098546867,
+      "score": 2.8311608858622055,
       "isNewListing": false,
       "historyDays": 119.98958333333333,
-      "quoteVolume24h": 428502.6197,
+      "quoteVolume24h": 46570.0422,
       "holdoutBase": {
-        "trades": 5,
+        "trades": 4,
         "wins": 4,
-        "winRate": 0.8,
-        "netPnlUSDT": 0.14996860070839432,
-        "expectancyUSDT": 0.029993720141678865,
-        "profitFactor": 1.9785724341440964,
-        "maxDrawdownUSDT": 0.15325242718446655
+        "winRate": 1.0,
+        "netPnlUSDT": 0.3032210278928609,
+        "expectancyUSDT": 0.07580525697321522,
+        "profitFactor": 999.0,
+        "maxDrawdownUSDT": 0.0
       },
       "holdoutStress2x": {
-        "trades": 5,
+        "trades": 4,
         "wins": 4,
-        "winRate": 0.8,
-        "netPnlUSDT": 0.09476342693391145,
-        "expectancyUSDT": 0.01895268538678229,
-        "profitFactor": 1.577438353827224,
-        "maxDrawdownUSDT": 0.16411003236246008
+        "winRate": 1.0,
+        "netPnlUSDT": 0.2588734592963715,
+        "expectancyUSDT": 0.06471836482409288,
+        "profitFactor": 999.0,
+        "maxDrawdownUSDT": 0.0
       },
       "liveEligible": false,
-      "paperCandidate": true,
-      "discoveryPass": false
-    },
-    {
-      "family": "TREND_BREAKOUT",
-      "params": {
-        "fast": 20,
-        "slow": 60,
-        "lookback": 40,
-        "relvol": 1.0,
-        "sl": 0.015,
-        "tp": 0.04
-      },
-      "symbol": "NIGHTUSDT",
-      "candidateId": "VBT-NIGHTUSDT-TREND_BREAKOUT-005",
-      "validation": {
-        "trades": 9,
-        "wins": 3,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": 0.23499675623484567,
-        "expectancyUSDT": 0.02611075069276063,
-        "profitFactor": 1.4757079645030482,
-        "maxDrawdownUSDT": 0.24527788793039285
-      },
-      "score": 4.827852678192408,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 1146414.57224,
-      "holdoutBase": {
-        "trades": 14,
-        "wins": 5,
-        "winRate": 0.35714285714285715,
-        "netPnlUSDT": 0.40838949423924326,
-        "expectancyUSDT": 0.029170678159945947,
-        "profitFactor": 1.665652271153584,
-        "maxDrawdownUSDT": 0.4439979123051977
-      },
-      "holdoutStress2x": {
-        "trades": 14,
-        "wins": 5,
-        "winRate": 0.35714285714285715,
-        "netPnlUSDT": 0.25382654179255737,
-        "expectancyUSDT": 0.018130467270896955,
-        "profitFactor": 1.3564965835179001,
-        "maxDrawdownUSDT": 0.49860852500559283
-      },
-      "liveEligible": false,
-      "paperCandidate": true,
+      "paperCandidate": false,
       "discoveryPass": false
     },
     {
       "family": "MEAN_REVERSION",
       "params": {
-        "bb": 2.0,
-        "rsi_in": 34,
-        "rsi_out": 55,
-        "sl": 0.02,
+        "bb": 1.6,
+        "rsi_in": 28,
+        "rsi_out": 50,
+        "sl": 0.015,
         "tp": 0.025
       },
-      "symbol": "SFPUSDT",
-      "candidateId": "VBT-SFPUSDT-MEAN_REVERSION-032",
+      "symbol": "PREDICTUSDT",
+      "candidateId": "VBT-PREDICTUSDT-MEAN_REVERSION-017",
       "validation": {
-        "trades": 36,
-        "wins": 22,
-        "winRate": 0.6111111111111112,
-        "netPnlUSDT": -0.3601608975447649,
-        "expectancyUSDT": -0.010004469376243469,
-        "profitFactor": 0.776979714722089,
-        "maxDrawdownUSDT": 0.7214952579726177
+        "trades": 3,
+        "wins": 2,
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.11992557788584676,
+        "expectancyUSDT": 0.03997519262861559,
+        "profitFactor": 4.880855564131934,
+        "maxDrawdownUSDT": 0.03090184004636401
       },
-      "score": 2.0097471714650674,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 287975.4412,
+      "score": 9.148192061128396,
+      "isNewListing": true,
+      "historyDays": 18.927083333333332,
+      "quoteVolume24h": 1073926.70811,
       "holdoutBase": {
-        "trades": 28,
-        "wins": 19,
-        "winRate": 0.6785714285714286,
-        "netPnlUSDT": 0.40272313541190974,
-        "expectancyUSDT": 0.01438296912185392,
-        "profitFactor": 1.7210412968089681,
-        "maxDrawdownUSDT": 0.2778806650000959
+        "trades": 2,
+        "wins": 2,
+        "winRate": 1.0,
+        "netPnlUSDT": 0.10897770720298913,
+        "expectancyUSDT": 0.054488853601494566,
+        "profitFactor": 999.0,
+        "maxDrawdownUSDT": 0.0
       },
       "holdoutStress2x": {
-        "trades": 28,
-        "wins": 15,
-        "winRate": 0.5357142857142857,
-        "netPnlUSDT": 0.09401170084192781,
-        "expectancyUSDT": 0.0033575607443545644,
-        "profitFactor": 1.138670987649494,
-        "maxDrawdownUSDT": 0.33863043240415225
+        "trades": 2,
+        "wins": 1,
+        "winRate": 0.5,
+        "netPnlUSDT": 0.08684659838697013,
+        "expectancyUSDT": 0.04342329919348507,
+        "profitFactor": 9.170465510155013,
+        "maxDrawdownUSDT": 0.010629332965059227
       },
       "liveEligible": false,
-      "paperCandidate": true,
+      "paperCandidate": false,
       "discoveryPass": false
     },
     {
       "family": "VOLUME_ANOMALY",
       "params": {
         "shock": 0.02,
-        "relvol": 2.0,
+        "relvol": 1.6,
         "mode": "CONTINUATION",
         "sl": 0.018,
         "tp": 0.035
       },
-      "symbol": "PREDICTUSDT",
-      "candidateId": "VBT-PREDICTUSDT-VOLUME_ANOMALY-063",
+      "symbol": "REUSDT",
+      "candidateId": "VBT-REUSDT-VOLUME_ANOMALY-061",
       "validation": {
-        "trades": 3,
-        "wins": 2,
-        "winRate": 0.6666666666666666,
-        "netPnlUSDT": 0.28413863359369285,
-        "expectancyUSDT": 0.09471287786456428,
-        "profitFactor": 3.7884369155089206,
-        "maxDrawdownUSDT": 0.10189889253486462
+        "trades": 20,
+        "wins": 8,
+        "winRate": 0.4,
+        "netPnlUSDT": 0.3931640493638852,
+        "expectancyUSDT": 0.01965820246819426,
+        "profitFactor": 1.3302636886859196,
+        "maxDrawdownUSDT": 0.605507162027908
       },
-      "score": 11.312850502195369,
-      "isNewListing": true,
-      "historyDays": 17.947916666666668,
-      "quoteVolume24h": 1614603.30128,
+      "score": 4.300059813732802,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 1232786.23185,
       "holdoutBase": {
-        "trades": 1,
-        "wins": 1,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.19186466675716063,
-        "expectancyUSDT": 0.19186466675716063,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
+        "trades": 4,
+        "wins": 2,
+        "winRate": 0.5,
+        "netPnlUSDT": 0.19425270111090992,
+        "expectancyUSDT": 0.04856317527772748,
+        "profitFactor": 2.0834388244079562,
+        "maxDrawdownUSDT": 0.17929272676476127
       },
       "holdoutStress2x": {
-        "trades": 1,
-        "wins": 1,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.18066159902266896,
-        "expectancyUSDT": 0.18066159902266896,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
+        "trades": 4,
+        "wins": 2,
+        "winRate": 0.5,
+        "netPnlUSDT": 0.1500142099186067,
+        "expectancyUSDT": 0.037503552479651675,
+        "profitFactor": 1.7458373909516942,
+        "maxDrawdownUSDT": 0.20113527658781954
       },
       "liveEligible": false,
       "paperCandidate": false,
@@ -1164,316 +1161,38 @@
         "sl": 0.02,
         "tp": 0.025
       },
-      "symbol": "CITYUSDT",
-      "candidateId": "VBT-CITYUSDT-MEAN_REVERSION-026",
-      "validation": {
-        "trades": 7,
-        "wins": 4,
-        "winRate": 0.5714285714285714,
-        "netPnlUSDT": 0.10581263293006699,
-        "expectancyUSDT": 0.015116090418580998,
-        "profitFactor": 1.2924776867925853,
-        "maxDrawdownUSDT": 0.35078018942383604
-      },
-      "score": 3.853064767426361,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 377363.28476,
-      "holdoutBase": {
-        "trades": 1,
-        "wins": 1,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.07667819148936134,
-        "expectancyUSDT": 0.07667819148936134,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
-      },
-      "holdoutStress2x": {
-        "trades": 1,
-        "wins": 1,
-        "winRate": 1.0,
-        "netPnlUSDT": 0.06559042553191453,
-        "expectancyUSDT": 0.06559042553191453,
-        "profitFactor": 999.0,
-        "maxDrawdownUSDT": 0.0
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "TREND_BREAKOUT",
-      "params": {
-        "fast": 30,
-        "slow": 60,
-        "lookback": 40,
-        "relvol": 1.3,
-        "sl": 0.015,
-        "tp": 0.04
-      },
-      "symbol": "JTOUSDT",
-      "candidateId": "VBT-JTOUSDT-TREND_BREAKOUT-015",
+      "symbol": "AIUSDT",
+      "candidateId": "VBT-AIUSDT-MEAN_REVERSION-026",
       "validation": {
         "trades": 6,
-        "wins": 2,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": 0.2675542982417345,
-        "expectancyUSDT": 0.044592383040289084,
-        "profitFactor": 1.8098368614970208,
-        "maxDrawdownUSDT": 0.3303804889137153
+        "wins": 5,
+        "winRate": 0.8333333333333334,
+        "netPnlUSDT": 0.42986701166171926,
+        "expectancyUSDT": 0.07164450194361988,
+        "profitFactor": 4.295372475033587,
+        "maxDrawdownUSDT": 0.13044565217391335
       },
-      "score": 6.312654304234315,
+      "score": 10.440124099483924,
       "isNewListing": false,
       "historyDays": 119.98958333333333,
-      "quoteVolume24h": 993769.86393,
+      "quoteVolume24h": 67503.11929,
       "holdoutBase": {
-        "trades": 15,
-        "wins": 5,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": 0.16200983936832533,
-        "expectancyUSDT": 0.010800655957888355,
-        "profitFactor": 1.1930893015316815,
-        "maxDrawdownUSDT": 0.7355854645345345
-      },
-      "holdoutStress2x": {
-        "trades": 15,
-        "wins": 5,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": -0.0033174978082195355,
-        "expectancyUSDT": -0.00022116652054796903,
-        "profitFactor": 0.9965016782158646,
-        "maxDrawdownUSDT": 0.8339482418473128
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "BTC_LEAD_LAG",
-      "params": {
-        "btc_ret": 0.007,
-        "alt_lag": 0.001,
-        "relvol": 1.1,
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "DIAUSDT",
-      "candidateId": "VBT-DIAUSDT-BTC_LEAD_LAG-054",
-      "validation": {
         "trades": 3,
         "wins": 2,
         "winRate": 0.6666666666666666,
-        "netPnlUSDT": 0.026037668656917656,
-        "expectancyUSDT": 0.008679222885639219,
-        "profitFactor": 1.8531723579236767,
-        "maxDrawdownUSDT": 0.03051865008881
-      },
-      "score": 5.029418282703677,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 3945574.17963,
-      "holdoutBase": {
-        "trades": 14,
-        "wins": 6,
-        "winRate": 0.42857142857142855,
-        "netPnlUSDT": 0.1387301999333162,
-        "expectancyUSDT": 0.009909299995236872,
-        "profitFactor": 1.6002802312351327,
-        "maxDrawdownUSDT": 0.08043171241616903
-      },
-      "holdoutStress2x": {
-        "trades": 14,
-        "wins": 6,
-        "winRate": 0.42857142857142855,
-        "netPnlUSDT": -0.01556282328984026,
-        "expectancyUSDT": -0.00111163023498859,
-        "profitFactor": 0.9512084903199006,
-        "maxDrawdownUSDT": 0.11338423322456125
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "VOLUME_ANOMALY",
-      "params": {
-        "shock": 0.012,
-        "relvol": 2.0,
-        "mode": "CONTINUATION",
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "ANIMEUSDT",
-      "candidateId": "VBT-ANIMEUSDT-VOLUME_ANOMALY-059",
-      "validation": {
-        "trades": 28,
-        "wins": 8,
-        "winRate": 0.2857142857142857,
-        "netPnlUSDT": 0.4103092709165488,
-        "expectancyUSDT": 0.014653902532733885,
-        "profitFactor": 1.2380010524167917,
-        "maxDrawdownUSDT": 0.527489806025486
-      },
-      "score": 4.0565373002424145,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 177420.8224434,
-      "holdoutBase": {
-        "trades": 22,
-        "wins": 9,
-        "winRate": 0.4090909090909091,
-        "netPnlUSDT": 0.16416932800353579,
-        "expectancyUSDT": 0.007462242181978899,
-        "profitFactor": 1.1786231227409534,
-        "maxDrawdownUSDT": 0.3093885969434248
-      },
-      "holdoutStress2x": {
-        "trades": 22,
-        "wins": 8,
-        "winRate": 0.36363636363636365,
-        "netPnlUSDT": -0.07823724790037165,
-        "expectancyUSDT": -0.003556238540925984,
-        "profitFactor": 0.9266558264455967,
-        "maxDrawdownUSDT": 0.4352763371487328
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "VOLUME_ANOMALY",
-      "params": {
-        "shock": 0.02,
-        "relvol": 1.6,
-        "mode": "REVERSAL",
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "COTIUSDT",
-      "candidateId": "VBT-COTIUSDT-VOLUME_ANOMALY-062",
-      "validation": {
-        "trades": 20,
-        "wins": 14,
-        "winRate": 0.7,
-        "netPnlUSDT": 0.641602337994357,
-        "expectancyUSDT": 0.03208011689971785,
-        "profitFactor": 1.6392878068842576,
-        "maxDrawdownUSDT": 0.49773797687130683
-      },
-      "score": 5.607215901294401,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 153868.34983,
-      "holdoutBase": {
-        "trades": 3,
-        "wins": 1,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": 0.016115908808381055,
-        "expectancyUSDT": 0.005371969602793685,
-        "profitFactor": 1.0656023110957105,
-        "maxDrawdownUSDT": 0.1345787197231847
+        "netPnlUSDT": 0.08740867842683457,
+        "expectancyUSDT": 0.02913622614227819,
+        "profitFactor": 1.6900302850714002,
+        "maxDrawdownUSDT": 0.12667368421052713
       },
       "holdoutStress2x": {
         "trades": 3,
-        "wins": 1,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": -0.016933256265501226,
-        "expectancyUSDT": -0.005644418755167076,
-        "profitFactor": 0.9366831486326113,
-        "maxDrawdownUSDT": 0.14545501730103935
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "BTC_LEAD_LAG",
-      "params": {
-        "btc_ret": 0.007,
-        "alt_lag": 0.003,
-        "relvol": 0.8,
-        "sl": 0.018,
-        "tp": 0.035
-      },
-      "symbol": "DCRUSDT",
-      "candidateId": "VBT-DCRUSDT-BTC_LEAD_LAG-055",
-      "validation": {
-        "trades": 10,
-        "wins": 5,
-        "winRate": 0.5,
-        "netPnlUSDT": 0.03973077115268813,
-        "expectancyUSDT": 0.003973077115268813,
-        "profitFactor": 1.4181420407663765,
-        "maxDrawdownUSDT": 0.07792691304892882
-      },
-      "score": 3.8770037669595685,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 363455.07682,
-      "holdoutBase": {
-        "trades": 28,
-        "wins": 10,
-        "winRate": 0.35714285714285715,
-        "netPnlUSDT": -0.028849576064542512,
-        "expectancyUSDT": -0.0010303420023050898,
-        "profitFactor": 0.9474579100698695,
-        "maxDrawdownUSDT": 0.34640795140962954
-      },
-      "holdoutStress2x": {
-        "trades": 28,
-        "wins": 6,
-        "winRate": 0.21428571428571427,
-        "netPnlUSDT": -0.3371290059183317,
-        "expectancyUSDT": -0.012040321639940418,
-        "profitFactor": 0.5665452064423523,
-        "maxDrawdownUSDT": 0.6231104322586802
-      },
-      "liveEligible": false,
-      "paperCandidate": false,
-      "discoveryPass": false
-    },
-    {
-      "family": "TREND_BREAKOUT",
-      "params": {
-        "fast": 30,
-        "slow": 60,
-        "lookback": 40,
-        "relvol": 1.0,
-        "sl": 0.015,
-        "tp": 0.04
-      },
-      "symbol": "ARPAUSDT",
-      "candidateId": "VBT-ARPAUSDT-TREND_BREAKOUT-013",
-      "validation": {
-        "trades": 6,
         "wins": 2,
-        "winRate": 0.3333333333333333,
-        "netPnlUSDT": 0.22359676950813562,
-        "expectancyUSDT": 0.03726612825135594,
-        "profitFactor": 1.7588452827838845,
-        "maxDrawdownUSDT": 0.14914466825493497
-      },
-      "score": 5.955557703124722,
-      "isNewListing": false,
-      "historyDays": 119.98958333333333,
-      "quoteVolume24h": 128816.272561,
-      "holdoutBase": {
-        "trades": 4,
-        "wins": 1,
-        "winRate": 0.25,
-        "netPnlUSDT": -0.008577065291172942,
-        "expectancyUSDT": -0.0021442663227932354,
-        "profitFactor": 0.9645779827422081,
-        "maxDrawdownUSDT": 0.24213937983123257
-      },
-      "holdoutStress2x": {
-        "trades": 4,
-        "wins": 1,
-        "winRate": 0.25,
-        "netPnlUSDT": -0.05261252368427487,
-        "expectancyUSDT": -0.013153130921068717,
-        "profitFactor": 0.8086330421116248,
-        "maxDrawdownUSDT": 0.2749300311026728
+        "winRate": 0.6666666666666666,
+        "netPnlUSDT": 0.05428814921920011,
+        "expectancyUSDT": 0.01809604973973337,
+        "profitFactor": 1.3946567321567171,
+        "maxDrawdownUSDT": 0.1375578947368429
       },
       "liveEligible": false,
       "paperCandidate": false,
@@ -1483,49 +1202,280 @@
       "family": "MEAN_REVERSION",
       "params": {
         "bb": 1.6,
-        "rsi_in": 28,
+        "rsi_in": 34,
+        "rsi_out": 55,
+        "sl": 0.015,
+        "tp": 0.025
+      },
+      "symbol": "LISTAUSDT",
+      "candidateId": "VBT-LISTAUSDT-MEAN_REVERSION-023",
+      "validation": {
+        "trades": 40,
+        "wins": 23,
+        "winRate": 0.575,
+        "netPnlUSDT": 0.8211017558134219,
+        "expectancyUSDT": 0.020527543895335548,
+        "profitFactor": 1.4003359083281406,
+        "maxDrawdownUSDT": 0.4352883455210502
+      },
+      "score": 4.969590605701406,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 295188.45905,
+      "holdoutBase": {
+        "trades": 31,
+        "wins": 18,
+        "winRate": 0.5806451612903226,
+        "netPnlUSDT": 0.2900909378083839,
+        "expectancyUSDT": 0.009357772187367223,
+        "profitFactor": 1.2017330663260044,
+        "maxDrawdownUSDT": 0.6025134996759667
+      },
+      "holdoutStress2x": {
+        "trades": 31,
+        "wins": 16,
+        "winRate": 0.5161290322580645,
+        "netPnlUSDT": -0.05154078485208487,
+        "expectancyUSDT": -0.0016626059629704796,
+        "profitFactor": 0.9674527077881987,
+        "maxDrawdownUSDT": 0.7120204931697847
+      },
+      "liveEligible": false,
+      "paperCandidate": false,
+      "discoveryPass": false
+    },
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 1.6,
+        "rsi_in": 34,
+        "rsi_out": 55,
+        "sl": 0.015,
+        "tp": 0.025
+      },
+      "symbol": "BMTUSDT",
+      "candidateId": "VBT-BMTUSDT-MEAN_REVERSION-023",
+      "validation": {
+        "trades": 41,
+        "wins": 24,
+        "winRate": 0.5853658536585366,
+        "netPnlUSDT": -0.12457310709750366,
+        "expectancyUSDT": -0.003038368465792772,
+        "profitFactor": 0.9387962305599185,
+        "maxDrawdownUSDT": 0.7322118979546547
+      },
+      "score": 2.7891816734839563,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 1865397.662279,
+      "holdoutBase": {
+        "trades": 35,
+        "wins": 22,
+        "winRate": 0.6285714285714286,
+        "netPnlUSDT": 0.30861186026787024,
+        "expectancyUSDT": 0.00881748172193915,
+        "profitFactor": 1.3494721909176837,
+        "maxDrawdownUSDT": 0.26077482822812537
+      },
+      "holdoutStress2x": {
+        "trades": 35,
+        "wins": 19,
+        "winRate": 0.5428571428571428,
+        "netPnlUSDT": -0.07708244589856386,
+        "expectancyUSDT": -0.0022023555971018246,
+        "profitFactor": 0.9257042389236635,
+        "maxDrawdownUSDT": 0.41930425403433136
+      },
+      "liveEligible": false,
+      "paperCandidate": false,
+      "discoveryPass": false
+    },
+    {
+      "family": "TREND_BREAKOUT",
+      "params": {
+        "fast": 20,
+        "slow": 60,
+        "lookback": 40,
+        "relvol": 1.3,
+        "sl": 0.015,
+        "tp": 0.04
+      },
+      "symbol": "REDUSDT",
+      "candidateId": "VBT-REDUSDT-TREND_BREAKOUT-007",
+      "validation": {
+        "trades": 7,
+        "wins": 2,
+        "winRate": 0.2857142857142857,
+        "netPnlUSDT": 0.013668406059863858,
+        "expectancyUSDT": 0.0019526294371234082,
+        "profitFactor": 1.0419547487272034,
+        "maxDrawdownUSDT": 0.1676678105296343
+      },
+      "score": 2.764308315617573,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 1385794.985357,
+      "holdoutBase": {
+        "trades": 15,
+        "wins": 5,
+        "winRate": 0.3333333333333333,
+        "netPnlUSDT": 0.10540306917486508,
+        "expectancyUSDT": 0.007026871278324339,
+        "profitFactor": 1.1181042266208927,
+        "maxDrawdownUSDT": 0.7596954147002473
+      },
+      "holdoutStress2x": {
+        "trades": 15,
+        "wins": 3,
+        "winRate": 0.2,
+        "netPnlUSDT": -0.059867604568052735,
+        "expectancyUSDT": -0.003991173637870183,
+        "profitFactor": 0.9407546790086341,
+        "maxDrawdownUSDT": 0.9130891129838306
+      },
+      "liveEligible": false,
+      "paperCandidate": false,
+      "discoveryPass": false
+    },
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 2.0,
+        "rsi_in": 34,
+        "rsi_out": 50,
+        "sl": 0.015,
+        "tp": 0.025
+      },
+      "symbol": "ILVUSDT",
+      "candidateId": "VBT-ILVUSDT-MEAN_REVERSION-029",
+      "validation": {
+        "trades": 32,
+        "wins": 19,
+        "winRate": 0.59375,
+        "netPnlUSDT": -0.3398501128193493,
+        "expectancyUSDT": -0.010620316025604665,
+        "profitFactor": 0.7651990297236014,
+        "maxDrawdownUSDT": 0.5321120829576036
+      },
+      "score": 1.9419457042496557,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 48550.531167,
+      "holdoutBase": {
+        "trades": 24,
+        "wins": 15,
+        "winRate": 0.625,
+        "netPnlUSDT": 0.05949708379158383,
+        "expectancyUSDT": 0.0024790451579826595,
+        "profitFactor": 1.0904963213613437,
+        "maxDrawdownUSDT": 0.29843999077429295
+      },
+      "holdoutStress2x": {
+        "trades": 24,
+        "wins": 15,
+        "winRate": 0.625,
+        "netPnlUSDT": -0.20482673711311236,
+        "expectancyUSDT": -0.008534447379713015,
+        "profitFactor": 0.7290271877433893,
+        "maxDrawdownUSDT": 0.48453285024239234
+      },
+      "liveEligible": false,
+      "paperCandidate": false,
+      "discoveryPass": false
+    },
+    {
+      "family": "VOLATILITY_MOMENTUM",
+      "params": {
+        "lookback": 20,
+        "relvol": 1.8,
+        "rsi_min": 52,
+        "sl": 0.018,
+        "tp": 0.04
+      },
+      "symbol": "WAXPUSDT",
+      "candidateId": "VBT-WAXPUSDT-VOLATILITY_MOMENTUM-045",
+      "validation": {
+        "trades": 19,
+        "wins": 5,
+        "winRate": 0.2631578947368421,
+        "netPnlUSDT": 0.08257016416312013,
+        "expectancyUSDT": 0.004345798113848428,
+        "profitFactor": 1.135608216300469,
+        "maxDrawdownUSDT": 0.41206140809209413
+      },
+      "score": 3.248630972472877,
+      "isNewListing": false,
+      "historyDays": 119.98958333333333,
+      "quoteVolume24h": 33351.50529,
+      "holdoutBase": {
+        "trades": 23,
+        "wins": 8,
+        "winRate": 0.34782608695652173,
+        "netPnlUSDT": 0.05284202042239232,
+        "expectancyUSDT": 0.002297479148799666,
+        "profitFactor": 1.0785986680263933,
+        "maxDrawdownUSDT": 0.5100718795278301
+      },
+      "holdoutStress2x": {
+        "trades": 23,
+        "wins": 7,
+        "winRate": 0.30434782608695654,
+        "netPnlUSDT": -0.20046412774619865,
+        "expectancyUSDT": -0.008715831641139071,
+        "profitFactor": 0.7615106650625673,
+        "maxDrawdownUSDT": 0.6967484842530274
+      },
+      "liveEligible": false,
+      "paperCandidate": false,
+      "discoveryPass": false
+    },
+    {
+      "family": "MEAN_REVERSION",
+      "params": {
+        "bb": 2.0,
+        "rsi_in": 34,
         "rsi_out": 55,
         "sl": 0.02,
         "tp": 0.025
       },
-      "symbol": "FRAXUSDT",
-      "candidateId": "VBT-FRAXUSDT-MEAN_REVERSION-020",
+      "symbol": "WIFUSDT",
+      "candidateId": "VBT-WIFUSDT-MEAN_REVERSION-032",
       "validation": {
-        "trades": 25,
-        "wins": 16,
-        "winRate": 0.64,
-        "netPnlUSDT": 0.07019402962191595,
-        "expectancyUSDT": 0.002807761184876638,
-        "profitFactor": 1.0664282033123516,
-        "maxDrawdownUSDT": 0.3649226681372864
+        "trades": 35,
+        "wins": 21,
+        "winRate": 0.6,
+        "netPnlUSDT": -0.7126315308140847,
+        "expectancyUSDT": -0.02036090088040242,
+        "profitFactor": 0.6883428907424033,
+        "maxDrawdownUSDT": 1.1742311957332359
       },
-      "score": 3.150658021827894,
+      "score": 1.1954402731332792,
       "isNewListing": false,
       "historyDays": 119.98958333333333,
-      "quoteVolume24h": 16928615.19523,
+      "quoteVolume24h": 2227335.014863,
       "holdoutBase": {
-        "trades": 15,
-        "wins": 8,
-        "winRate": 0.5333333333333333,
-        "netPnlUSDT": -0.11916521812026931,
-        "expectancyUSDT": -0.00794434787468462,
-        "profitFactor": 0.9142369272468804,
-        "maxDrawdownUSDT": 0.9717830415115758
+        "trades": 30,
+        "wins": 18,
+        "winRate": 0.6,
+        "netPnlUSDT": -0.08721316052036611,
+        "expectancyUSDT": -0.00290710535067887,
+        "profitFactor": 0.900331082327808,
+        "maxDrawdownUSDT": 0.5257078965695412
       },
       "holdoutStress2x": {
-        "trades": 15,
-        "wins": 8,
+        "trades": 30,
+        "wins": 16,
         "winRate": 0.5333333333333333,
-        "netPnlUSDT": -0.28421109878281164,
-        "expectancyUSDT": -0.018947406585520778,
-        "profitFactor": 0.8060199366974476,
-        "maxDrawdownUSDT": 0.992832307736289
+        "netPnlUSDT": -0.41745619038971493,
+        "expectancyUSDT": -0.013915206346323832,
+        "profitFactor": 0.5897008922816334,
+        "maxDrawdownUSDT": 0.6528262733314865
       },
-      "liveEligible": true,
+      "liveEligible": false,
       "paperCandidate": false,
       "discoveryPass": false
     }
   ],
   "dataFailures": {},
-  "generatedAt": "2026-12-29T08:49:01.172362+00:00"
+  "generatedAt": "2026-12-30T08:19:49.755448+00:00"
 }
