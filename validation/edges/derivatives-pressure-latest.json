@@ -8,77 +8,88 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "HOMEUSDT",
-      "price": 0.00844,
-      "quoteVolume24h": 24647639.93167,
-      "score": 60,
-      "oiChange2h": -0.02490735038731884,
-      "takerBuySellRatio1h": 1.0731,
-      "fundingRate": 0.00010767,
-      "basis": 0.0014603266122075187,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "ENJUSDT",
-      "price": 0.02154,
-      "quoteVolume24h": 25427268.451452,
-      "score": 55,
-      "oiChange2h": 0.030469091044487584,
-      "takerBuySellRatio1h": 0.997375,
-      "fundingRate": -0.00378235,
-      "basis": -0.007378496568739457,
-      "paperLongPressure": false
+      "symbol": "STRKUSDT",
+      "price": 0.07694,
+      "quoteVolume24h": 53715972.0443765,
+      "score": 100,
+      "oiChange2h": 0.03784094338493116,
+      "takerBuySellRatio1h": 1.3767749999999999,
+      "fundingRate": 5e-05,
+      "basis": -0.0009479752138403796,
+      "paperLongPressure": true
     },
     {
       "symbol": "NEARUSDT",
-      "price": 2.581,
-      "quoteVolume24h": 71910998.1321,
-      "score": 40,
-      "oiChange2h": -0.03691023762668977,
-      "takerBuySellRatio1h": 0.750175,
+      "price": 2.531,
+      "quoteVolume24h": 70854790.4324,
+      "score": 90,
+      "oiChange2h": 0.002569494091973379,
+      "takerBuySellRatio1h": 1.365025,
       "fundingRate": 0.0001,
-      "basis": 5.239146560587216e-06,
-      "paperLongPressure": false
-    },
-    {
-      "symbol": "STRKUSDT",
-      "price": 0.07959,
-      "quoteVolume24h": 59187656.3918843,
-      "score": 40,
-      "oiChange2h": -0.04708077491248408,
-      "takerBuySellRatio1h": 0.8302499999999999,
-      "fundingRate": 5e-05,
-      "basis": -0.0003325524360565657,
-      "paperLongPressure": false
+      "basis": -0.00037573103436772115,
+      "paperLongPressure": true
     },
     {
       "symbol": "ENAUSDT",
-      "price": 0.1265,
-      "quoteVolume24h": 37192341.969952,
-      "score": 40,
-      "oiChange2h": -0.03222815676277524,
-      "takerBuySellRatio1h": 0.88195,
-      "fundingRate": 1.07e-06,
-      "basis": -0.0005609000200457182,
+      "price": 0.1234,
+      "quoteVolume24h": 36288221.310174,
+      "score": 90,
+      "oiChange2h": 0.013018324717059881,
+      "takerBuySellRatio1h": 1.152425,
+      "fundingRate": -4.589e-05,
+      "basis": -0.0008705518910095966,
+      "paperLongPressure": true
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "price": 0.01004,
+      "quoteVolume24h": 26408585.29697,
+      "score": 70,
+      "oiChange2h": 0.023579321329295855,
+      "takerBuySellRatio1h": 0.854425,
+      "fundingRate": 0.0002579,
+      "basis": 0.0007273306963444526,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "PUMPUSDT",
+      "price": 0.003738,
+      "quoteVolume24h": 22083686.662857,
+      "score": 70,
+      "oiChange2h": -0.027522963657505506,
+      "takerBuySellRatio1h": 1.4016,
+      "fundingRate": -2.626e-05,
+      "basis": -0.00043351673053471096,
       "paperLongPressure": false
     },
     {
       "symbol": "SUIUSDT",
-      "price": 0.5553,
-      "quoteVolume24h": 25795248.5531,
-      "score": 40,
-      "oiChange2h": -0.03314675024296787,
-      "takerBuySellRatio1h": 1.023975,
-      "fundingRate": 0.0001,
-      "basis": -0.00019715183121638002,
+      "price": 0.5551,
+      "quoteVolume24h": 25119486.29891,
+      "score": 60,
+      "oiChange2h": 0.005234009147488949,
+      "takerBuySellRatio1h": 0.984075,
+      "fundingRate": -0.00014798,
+      "basis": -0.00048102638656244423,
+      "paperLongPressure": false
+    },
+    {
+      "symbol": "WLDUSDT",
+      "price": 0.2273,
+      "quoteVolume24h": 22912856.79892,
+      "score": 35,
+      "oiChange2h": -0.005241650811140586,
+      "takerBuySellRatio1h": 0.915925,
+      "fundingRate": -0.0010314,
+      "basis": -0.00074670832395618,
       "paperLongPressure": false
     }
   ],
-  "universeCount": 8,
-  "usableCount": 6,
+  "universeCount": 9,
+  "usableCount": 7,
   "failures": {
     "UUSDT": "NO_FUTURES_SERIES",
     "PEPEUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2026-12-31T15:34:55.357543+00:00"
+  "generatedAt": "2026-12-31T21:41:38.333112+00:00"
 }
