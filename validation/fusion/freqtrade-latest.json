@@ -8,6 +8,6 @@
   "candidateStatus": "NO_UNREJECTED_COMPATIBLE_CANDIDATE",
   "authorization": "RESEARCH_ONLY",
   "liveTrading": false,
-  "generatedAt": "2026-12-31T09:52:20.318328+00:00",
+  "generatedAt": "2027-01-01T10:15:26.195613+00:00",
   "notes": "No unified candidate; Freqtrade image pull and backtest skipped."
 }
