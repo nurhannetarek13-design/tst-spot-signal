@@ -8,7 +8,7 @@
     {
       "symbol": "BTCUSDT",
       "entry": 51183.84,
-      "stop": 49051.40014622,
+      "stop": 49073.49419940296,
       "qty": 0.000093789281,
       "notionalUSDT": 4.80049554,
       "riskUSDT": 0.2,
@@ -16,7 +16,7 @@
       "openedAt": "2026-12-31T06:29:06.486Z",
       "signalBarTime": "2026-12-31T04:00:00.000Z",
       "highestClose": 51191.75,
-      "barsHeld": 1,
+      "barsHeld": 2,
       "strategy": "REGIME_ADAPTIVE_RISK_MANAGED_MOMENTUM_V1",
       "mode": "PAPER_ONLY"
     }
@@ -161,7 +161,7 @@
     "BNBUSDT:1791057600000",
     "BTCUSDT:1798689600000"
   ],
-  "lastRunAt": "2026-12-31T16:27:27.976Z",
+  "lastRunAt": "2027-01-01T01:25:12.980Z",
   "liveTrading": false,
   "config": {
     "startingEquity": 20.12,
