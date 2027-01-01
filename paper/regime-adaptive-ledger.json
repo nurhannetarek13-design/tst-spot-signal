@@ -2,25 +2,9 @@
   "strategy": "REGIME_ADAPTIVE_RISK_MANAGED_MOMENTUM_V1",
   "mode": "PAPER_ONLY",
   "startingEquityUSDT": 20.12,
-  "cashUSDT": 15.34500415,
-  "realizedPnLUSDT": -0.10934225,
-  "openPositions": [
-    {
-      "symbol": "BTCUSDT",
-      "entry": 51183.84,
-      "stop": 49073.49419940296,
-      "qty": 0.000093789281,
-      "notionalUSDT": 4.80049554,
-      "riskUSDT": 0.2,
-      "score": 83,
-      "openedAt": "2026-12-31T06:29:06.486Z",
-      "signalBarTime": "2026-12-31T04:00:00.000Z",
-      "highestClose": 51191.75,
-      "barsHeld": 2,
-      "strategy": "REGIME_ADAPTIVE_RISK_MANAGED_MOMENTUM_V1",
-      "mode": "PAPER_ONLY"
-    }
-  ],
+  "cashUSDT": 19.97297063,
+  "realizedPnLUSDT": -0.2991531,
+  "openPositions": [],
   "closedTrades": [
     {
       "symbol": "ETHUSDT",
@@ -147,6 +131,20 @@
       "netPnLUSDT": 0.11505738,
       "barsHeld": 22,
       "strategy": "REGIME_ADAPTIVE_RISK_MANAGED_MOMENTUM_V1"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "entry": 51183.84,
+      "exit": 49344.30068226,
+      "qty": 0.000093789281,
+      "openedAt": "2026-12-31T06:29:06.486Z",
+      "closedAt": "2027-01-01T12:52:15.154Z",
+      "reason": "ATR_TRAILING_STOP",
+      "grossPnLUSDT": -0.17252907,
+      "costsUSDT": 0.01728178,
+      "netPnLUSDT": -0.18981085,
+      "barsHeld": 3,
+      "strategy": "REGIME_ADAPTIVE_RISK_MANAGED_MOMENTUM_V1"
     }
   ],
   "seenSignals": [
@@ -161,7 +159,7 @@
     "BNBUSDT:1791057600000",
     "BTCUSDT:1798689600000"
   ],
-  "lastRunAt": "2027-01-01T01:25:12.980Z",
+  "lastRunAt": "2027-01-01T12:52:15.154Z",
   "liveTrading": false,
   "config": {
     "startingEquity": 20.12,
@@ -174,11 +172,11 @@
     "atrStopMult": 2.5,
     "maxHoldBars": 120
   },
-  "todayRealizedPnLUSDT": 0,
+  "todayRealizedPnLUSDT": -0.18981085,
   "dailyLossGateOpen": true,
-  "openExposureUSDT": 4.80049554,
-  "closedTradeCount": 9,
+  "openExposureUSDT": 0,
+  "closedTradeCount": 10,
   "winCount": 3,
-  "lossCount": 6,
-  "winRate": 0.3333
+  "lossCount": 7,
+  "winRate": 0.3
 }
