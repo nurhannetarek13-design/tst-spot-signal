@@ -2,45 +2,43 @@
   "blocked": [
     {
       "detail": {
-        "allow_new_longs": false,
-        "breadth_15m": 0.8333333333333334,
-        "breadth_1h": 0.0,
-        "btc_atr_regime_ratio": 0.8942853989241624,
-        "btc_ret_1h": -0.020773795538993833,
-        "btc_ret_4h": -0.02755132962231832,
-        "macro_bull": false,
-        "risk_multiplier": 0.0,
-        "state": "RISK_OFF",
-        "symbols_in_breadth": 12,
-        "trend_1h": false
+        "crashVetoClear": true,
+        "ema200_4h": 50627.13815626755,
+        "ema20_1h": 48507.549477835404,
+        "ema50_1h": 49029.646017812236,
+        "ema50_4h": 48817.740800660176,
+        "macroBullish": false,
+        "ok": false,
+        "oneHourBullish": false,
+        "ret1h": 0.007858342690282738
       },
-      "reason": "MARKET_REGIME_RISK_OFF"
+      "reason": "BTC_REGIME_VETO"
     }
   ],
   "btc_regime": {
-    "crashVetoClear": false,
-    "ema200_4h": 50670.369416173475,
-    "ema20_1h": 49138.488279206016,
-    "ema50_1h": 49340.53474013731,
-    "ema50_4h": 48876.37008844483,
+    "crashVetoClear": true,
+    "ema200_4h": 50627.13815626755,
+    "ema20_1h": 48507.549477835404,
+    "ema50_1h": 49029.646017812236,
+    "ema50_4h": 48817.740800660176,
     "macroBullish": false,
     "ok": false,
     "oneHourBullish": false,
-    "ret1h": -0.020773795538993833
+    "ret1h": 0.007858342690282738
   },
   "btc_shock": {
     "ok": true,
     "reason": null,
-    "ret_1m": -0.0017342316610171604,
-    "ret_3m": -0.0017513288481769695,
+    "ret_1m": -0.0005158490276202521,
+    "ret_3m": -0.0007991489845963207,
     "shock": false
   },
   "cash_usdt": 20.0470515136,
   "clock_sync": {
-    "offset_ms": 207.556640625,
+    "offset_ms": 151.040283203125,
     "ok": true,
     "reasons": [],
-    "rtt_ms": 550.837158203125
+    "rtt_ms": 402.96728515625
   },
   "closed_trades": [
     {
@@ -66,27 +64,27 @@
     "ok": true,
     "unavailable_fraction": 0.0
   },
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "day_pnl": 0.0,
   "decision_log": [],
   "engine": "INDICATOR_ONLY_V3_EARLY_MOMENTUM",
   "executed_signal_ids": {},
   "exit_slippage_model": {},
-  "last_run": "2027-01-01T22:31:17.523124+00:00",
+  "last_run": "2027-01-02T02:53:17.757917+00:00",
   "loss_cooldown": {
     "active": false
   },
   "market_regime": {
-    "allow_new_longs": false,
-    "breadth_15m": 0.8333333333333334,
-    "breadth_1h": 0.0,
-    "btc_atr_regime_ratio": 0.8942853989241624,
-    "btc_ret_1h": -0.020773795538993833,
-    "btc_ret_4h": -0.02755132962231832,
+    "allow_new_longs": true,
+    "breadth_15m": 0.2,
+    "breadth_1h": 0.6666666666666666,
+    "btc_atr_regime_ratio": 1.2896351832790869,
+    "btc_ret_1h": 0.007858342690282738,
+    "btc_ret_4h": -0.013616814769268792,
     "macro_bull": false,
-    "risk_multiplier": 0.0,
-    "state": "RISK_OFF",
-    "symbols_in_breadth": 12,
+    "risk_multiplier": 0.75,
+    "state": "RANGE",
+    "symbols_in_breadth": 15,
     "trend_1h": false
   },
   "mode": "PAPER_ONLY",
@@ -103,29 +101,42 @@
     "requiredWinRate": 0.99
   },
   "relative_strength": {
+    "ADAUSDT": {
+      "excess_vs_btc": {
+        "15m": -0.0004625113988112606,
+        "1h": -0.0012083011275230149,
+        "5m": -0.001219250973124586
+      },
+      "percentile_15m": 0.6428571428571429,
+      "percentile_1h": 0.5,
+      "percentile_5m": 0.5,
+      "score": 55.00000000000001,
+      "strong": false,
+      "weak": false
+    },
     "BANANAUSDT": {
       "excess_vs_btc": {
-        "15m": -0.02937880675283866,
-        "1h": -0.026845252080053728,
-        "5m": -0.0034925320023645456
+        "15m": -0.01272743372096996,
+        "1h": -0.011662908168857067,
+        "5m": 0.0035208157937329787
       },
       "percentile_15m": 0.0,
       "percentile_1h": 0.0,
-      "percentile_5m": 0.0,
-      "score": 0.0,
+      "percentile_5m": 1.0,
+      "score": 40.0,
       "strong": false,
-      "weak": true
+      "weak": false
     },
     "BNBUSDT": {
       "excess_vs_btc": {
-        "15m": 0.00035451545700571074,
-        "1h": 0.0030517294054299704,
-        "5m": -0.00017593213831856858
+        "15m": 0.0006513224171833532,
+        "1h": -0.00044261235320397496,
+        "5m": -0.0016966987178991255
       },
-      "percentile_15m": 0.5454545454545454,
-      "percentile_1h": 0.6363636363636364,
-      "percentile_5m": 0.6363636363636364,
-      "score": 60.45454545454545,
+      "percentile_15m": 1.0,
+      "percentile_1h": 0.7142857142857143,
+      "percentile_5m": 0.42857142857142855,
+      "score": 70.0,
       "strong": false,
       "weak": false
     },
@@ -135,129 +146,155 @@
         "1h": 0.0,
         "5m": 0.0
       },
-      "percentile_15m": 0.36363636363636365,
-      "percentile_1h": 0.45454545454545453,
-      "percentile_5m": 0.7272727272727273,
-      "score": 53.18181818181819,
+      "percentile_15m": 0.8571428571428571,
+      "percentile_1h": 0.8571428571428571,
+      "percentile_5m": 0.8571428571428571,
+      "score": 85.71428571428571,
+      "strong": false,
+      "weak": false
+    },
+    "DOGEUSDT": {
+      "excess_vs_btc": {
+        "15m": 0.00021992718171648384,
+        "1h": -0.0011916760236159174,
+        "5m": -0.0011036343159175344
+      },
+      "percentile_15m": 0.9285714285714286,
+      "percentile_1h": 0.5714285714285714,
+      "percentile_5m": 0.5714285714285714,
+      "score": 69.64285714285714,
       "strong": false,
       "weak": false
     },
     "ENAUSDT": {
       "excess_vs_btc": {
-        "15m": 0.0033049239356985893,
-        "1h": -0.004689167423969076,
-        "5m": -0.0021635523037556448
+        "15m": -0.0004625113988112606,
+        "1h": -0.005335214010720124,
+        "5m": -0.0054755960030936635
       },
-      "percentile_15m": 1.0,
-      "percentile_1h": 0.2727272727272727,
-      "percentile_5m": 0.2727272727272727,
-      "score": 52.72727272727272,
+      "percentile_15m": 0.7142857142857143,
+      "percentile_1h": 0.35714285714285715,
+      "percentile_5m": 0.2857142857142857,
+      "score": 45.357142857142854,
       "strong": false,
       "weak": false
     },
     "ETHUSDT": {
       "excess_vs_btc": {
-        "15m": 0.0003678531578430455,
-        "1h": -8.523008478389382e-05,
-        "5m": 0.0002676765068261311
+        "15m": -0.000708222765548383,
+        "1h": 0.0010334703275920454,
+        "5m": -0.0008706024943722079
       },
-      "percentile_15m": 0.6363636363636364,
-      "percentile_1h": 0.36363636363636365,
-      "percentile_5m": 0.9090909090909091,
-      "score": 67.72727272727273,
-      "strong": true,
+      "percentile_15m": 0.5,
+      "percentile_1h": 0.9285714285714286,
+      "percentile_5m": 0.7142857142857143,
+      "score": 69.28571428571428,
+      "strong": false,
       "weak": false
     },
     "HYPEUSDT": {
       "excess_vs_btc": {
-        "15m": 0.0007991574096788412,
-        "1h": 0.005086441747883308,
-        "5m": -0.00029613867163624796
+        "15m": -0.004655686644618018,
+        "1h": -0.0004788028262976418,
+        "5m": -0.006628457883073757
       },
-      "percentile_15m": 0.9090909090909091,
-      "percentile_1h": 0.9090909090909091,
-      "percentile_5m": 0.5454545454545454,
-      "score": 76.36363636363637,
-      "strong": true,
-      "weak": false
+      "percentile_15m": 0.07142857142857142,
+      "percentile_1h": 0.6428571428571429,
+      "percentile_5m": 0.21428571428571427,
+      "score": 27.142857142857146,
+      "strong": false,
+      "weak": true
     },
     "NEARUSDT": {
       "excess_vs_btc": {
-        "15m": -0.0007476872828702241,
-        "1h": 0.0026946994937961932,
-        "5m": -0.0016661814824356913
+        "15m": -0.002023182487379316,
+        "1h": -0.009412344244284276,
+        "5m": -0.013129529364458437
       },
-      "percentile_15m": 0.2727272727272727,
-      "percentile_1h": 0.5454545454545454,
-      "percentile_5m": 0.36363636363636365,
-      "score": 37.72727272727273,
+      "percentile_15m": 0.21428571428571427,
+      "percentile_1h": 0.14285714285714285,
+      "percentile_5m": 0.07142857142857142,
+      "score": 13.928571428571429,
       "strong": false,
-      "weak": false
+      "weak": true
     },
     "PEPEUSDT": {
       "excess_vs_btc": {
-        "15m": 0.0005377851255001787,
-        "1h": -0.006623464734978879,
-        "5m": 0.0018047016644983094
+        "15m": -0.0004625113988112606,
+        "1h": -0.010756893414920365,
+        "5m": -0.0008258976843074084
       },
-      "percentile_15m": 0.8181818181818182,
-      "percentile_1h": 0.18181818181818182,
-      "percentile_5m": 1.0,
-      "score": 73.18181818181819,
-      "strong": true,
+      "percentile_15m": 0.7857142857142857,
+      "percentile_1h": 0.07142857142857142,
+      "percentile_5m": 0.7857142857142857,
+      "score": 60.71428571428571,
+      "strong": false,
       "weak": false
     },
     "SOLUSDT": {
       "excess_vs_btc": {
-        "15m": 0.00023358206111989688,
-        "1h": 0.0037490021505640625,
-        "5m": 0.0001234642737788505
+        "15m": -0.0008066862396303165,
+        "1h": 0.0036139326443251907,
+        "5m": -0.0023908851644075524
       },
-      "percentile_15m": 0.45454545454545453,
-      "percentile_1h": 0.7272727272727273,
-      "percentile_5m": 0.8181818181818182,
-      "score": 66.81818181818183,
-      "strong": true,
+      "percentile_15m": 0.42857142857142855,
+      "percentile_1h": 1.0,
+      "percentile_5m": 0.35714285714285715,
+      "score": 54.28571428571429,
+      "strong": false,
       "weak": false
     },
     "STRKUSDT": {
       "excess_vs_btc": {
-        "15m": -0.009684888679767356,
-        "1h": -0.017317826835088868,
-        "5m": -0.0028316740143995434
+        "15m": -0.0015760971449136907,
+        "1h": -0.0003069512764943827,
+        "5m": -0.007107282349003596
       },
-      "percentile_15m": 0.09090909090909091,
-      "percentile_1h": 0.09090909090909091,
-      "percentile_5m": 0.09090909090909091,
-      "score": 9.090909090909092,
+      "percentile_15m": 0.35714285714285715,
+      "percentile_1h": 0.7857142857142857,
+      "percentile_5m": 0.14285714285714285,
+      "score": 37.857142857142854,
       "strong": false,
-      "weak": true
+      "weak": false
+    },
+    "UUSDT": {
+      "excess_vs_btc": {
+        "15m": -0.00047250560217337867,
+        "1h": -0.007868337093416833,
+        "5m": 0.002051096449792511
+      },
+      "percentile_15m": 0.5714285714285714,
+      "percentile_1h": 0.2857142857142857,
+      "percentile_5m": 0.9285714285714286,
+      "score": 64.28571428571428,
+      "strong": false,
+      "weak": false
     },
     "XRPUSDT": {
       "excess_vs_btc": {
-        "15m": -0.000937487142226967,
-        "1h": 0.00940559973853905,
-        "5m": -0.0006330014774300619
+        "15m": -0.0019816385911879397,
+        "1h": -0.0029864050510846063,
+        "5m": -0.001098351407359477
       },
-      "percentile_15m": 0.18181818181818182,
-      "percentile_1h": 1.0,
-      "percentile_5m": 0.45454545454545453,
-      "score": 49.54545454545455,
+      "percentile_15m": 0.2857142857142857,
+      "percentile_1h": 0.42857142857142855,
+      "percentile_5m": 0.6428571428571429,
+      "score": 46.42857142857143,
       "strong": false,
       "weak": false
     },
     "ZECUSDT": {
       "excess_vs_btc": {
-        "15m": 0.0005192771370252647,
-        "1h": 0.004748780881968284,
-        "5m": -0.0024918610853017498
+        "15m": -0.004381653313002776,
+        "1h": -0.008061264768204901,
+        "5m": -0.015286852295440245
       },
-      "percentile_15m": 0.7272727272727273,
-      "percentile_1h": 0.8181818181818182,
-      "percentile_5m": 0.18181818181818182,
-      "score": 53.18181818181819,
+      "percentile_15m": 0.14285714285714285,
+      "percentile_1h": 0.21428571428571427,
+      "percentile_5m": 0.0,
+      "score": 10.357142857142856,
       "strong": false,
-      "weak": false
+      "weak": true
     }
   },
   "seen": {
@@ -268,15 +305,18 @@
   "universe": [
     "BTCUSDT",
     "ETHUSDT",
-    "ZECUSDT",
     "SOLUSDT",
+    "ZECUSDT",
     "NEARUSDT",
     "XRPUSDT",
     "BNBUSDT",
     "STRKUSDT",
     "HYPEUSDT",
     "ENAUSDT",
-    "BANANAUSDT",
-    "PEPEUSDT"
+    "PEPEUSDT",
+    "DOGEUSDT",
+    "ADAUSDT",
+    "UUSDT",
+    "BANANAUSDT"
   ]
 }
