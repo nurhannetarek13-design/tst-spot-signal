@@ -8,36 +8,36 @@
   "note": "Public derivatives context for Spot only. No futures execution, no leverage. Funding/basis are optional fallbacks; OI+taker are primary.",
   "candidates": [
     {
-      "symbol": "ENAUSDT",
-      "price": 0.1238,
-      "quoteVolume24h": 27380678.181959,
-      "score": 70,
-      "oiChange2h": -0.02958310690342114,
-      "takerBuySellRatio1h": 1.225375,
-      "fundingRate": 5e-05,
-      "basis": -0.00024259189935316172,
-      "paperLongPressure": false
+      "symbol": "STRKUSDT",
+      "price": 0.07404,
+      "quoteVolume24h": 36155868.7526247,
+      "score": 100,
+      "oiChange2h": 0.05327847113918627,
+      "takerBuySellRatio1h": 1.2851,
+      "fundingRate": -4.406e-05,
+      "basis": -0.0007467051584240103,
+      "paperLongPressure": true
     },
     {
-      "symbol": "STRKUSDT",
-      "price": 0.07342,
-      "quoteVolume24h": 34317962.5058247,
+      "symbol": "ENAUSDT",
+      "price": 0.118,
+      "quoteVolume24h": 35065970.126991,
       "score": 60,
-      "oiChange2h": -0.030187175808817468,
-      "takerBuySellRatio1h": 1.0870250000000001,
-      "fundingRate": -7.54e-06,
-      "basis": -0.0006872237957097349,
+      "oiChange2h": 0.00772366518592249,
+      "takerBuySellRatio1h": 0.965175,
+      "fundingRate": -3.397e-05,
+      "basis": -0.0007467146336233021,
       "paperLongPressure": false
     },
     {
       "symbol": "NEARUSDT",
-      "price": 2.593,
-      "quoteVolume24h": 56686111.2445,
+      "price": 2.519,
+      "quoteVolume24h": 61459133.8248,
       "score": 40,
-      "oiChange2h": -0.005401379785288096,
-      "takerBuySellRatio1h": 0.9274,
-      "fundingRate": 5.649e-05,
-      "basis": -0.0005069021407388963,
+      "oiChange2h": -0.0038741813953517834,
+      "takerBuySellRatio1h": 0.937925,
+      "fundingRate": 5.178e-05,
+      "basis": -0.0005278110221801358,
       "paperLongPressure": false
     }
   ],
@@ -46,5 +46,5 @@
   "failures": {
     "PEPEUSDT": "NO_FUTURES_SERIES"
   },
-  "generatedAt": "2027-01-01T23:56:32.041123+00:00"
+  "generatedAt": "2027-01-02T04:59:05.769577+00:00"
 }
