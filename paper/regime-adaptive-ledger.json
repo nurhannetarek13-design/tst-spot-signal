@@ -159,7 +159,7 @@
     "BNBUSDT:1791057600000",
     "BTCUSDT:1798689600000"
   ],
-  "lastRunAt": "2027-01-01T22:17:11.379Z",
+  "lastRunAt": "2027-01-02T06:27:43.179Z",
   "liveTrading": false,
   "config": {
     "startingEquity": 20.12,
@@ -172,7 +172,7 @@
     "atrStopMult": 2.5,
     "maxHoldBars": 120
   },
-  "todayRealizedPnLUSDT": -0.18981085,
+  "todayRealizedPnLUSDT": 0,
   "dailyLossGateOpen": true,
   "openExposureUSDT": 0,
   "closedTradeCount": 10,
